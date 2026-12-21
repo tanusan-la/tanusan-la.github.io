@@ -159,6 +159,8 @@ networks:
   # Sorted by start year (Master Archive / cv.yaml)
   - name: "Children's Education and Culture Centre"  # Aug 2020
     logo: "assets/img/logos/cecc.png"
+  - name: "Japan Student Services Organization (JASSO)"  # Oct 2023
+    logo: "assets/img/logos/jasso.png"
   - name: "UNICEF Young People's Action Team"  # Dec 2024
     logo: "assets/img/logos/unicef.png"
   - name: "AIM ASEAN"  # Jan 2025
@@ -173,6 +175,8 @@ networks:
     logo: "assets/img/logos/ayo.png"
   - name: "AI Ready ASEAN"  # Oct 2025
     logo: "assets/img/logos/ai-ready-asean.png"
+  - name: "Sinxay mentor programme, UNICEF Lao PDR"  # Oct 2025
+    logo: "assets/img/logos/sinxay.png"
   - name: "Pocket Museum"  # Nov 2025
     logo: "assets/img/logos/pocket-museum.png"
   - name: "UN Youth Advisory Board, Lao PDR"  # Jul 2026
