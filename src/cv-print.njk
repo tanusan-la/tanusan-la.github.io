@@ -46,7 +46,7 @@ eleventyExcludeFromCollections: true
     <p class="contact">
       {%- if site.location %}{{ site.location }}{% endif %}
       {%- if site.email %} &nbsp;|&nbsp; <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
-      {%- for s in site.socials %} &nbsp;|&nbsp; <a href="{{ s.url }}">{{ s.url | replace("https://www.", "") | replace("https://", "") }}</a>{% endfor %}
+      {%- for s in site.socials %}{% if not s.icon %} &nbsp;|&nbsp; <a href="{{ s.url }}">{{ s.url | replace("https://www.", "") | replace("https://", "") }}</a>{% endif %}{% endfor %}
     </p>
     <p class="summary">{{ site.tagline }}</p>
 

@@ -42,6 +42,7 @@ export default function (eleventyConfig) {
   eleventyConfig.ignores.add("src/content/**"); // rendered into sections via renderFile, not standalone pages
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css", "src/assets/js": "assets/js" });
   eleventyConfig.addPassthroughCopy("src/assets/files");
+  eleventyConfig.addPassthroughCopy("src/assets/img/logos");
 
   eleventyConfig.addShortcode("icon", icon);
 

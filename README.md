@@ -66,10 +66,15 @@ To test the project-site paths locally, build with a prefix:
 PATH_PREFIX=/portfolio/ npm test
 ```
 
-## Image credits
+## Home page design (December 2026)
 
-The landmark outlines in the left column (`src/_includes/scene.njk`) were traced from photos:
+The home page works as a digital business card for links, QR codes and NFC cards:
+a profile card with Save contact and Download CV, a Connect with me card, three areas of work,
+highlight numbers and a visual roadmap, then About, Projects and CV.
 
-- Pha That Luang: "Pha That Luang, July 2023" on Wikimedia Commons, CC0.
-- Patuxai: "ประตูชัย (กำแพงนครเวียงจันทน์) - panoramio" by มะเดื่อ แสลงหลวง on Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The credit also appears in the scene caption, as the licence requires.
-- Vang Vieng: "Nam song river vang vieng" on Wikimedia Commons, public domain.
+- All home-page text lives in `src/_data/site.yaml` (`socials`, `hello`, `areas`, `highlights`, `roadmap`).
+- Area illustrations: `src/_includes/art/*.svg` (drawn for this site).
+- Save contact file: `src/assets/files/tounou-chanthavongsa.vcf` (no phone number; add one if wanted).
+- Fonts: Pretendard (Latin) and Noto Sans Lao. Icons: Lucide and Simple Icons.
+- Before and after screenshots: `work/screenshots/`. Design previews: `work/preview/`.
+- `src/_includes/scene.njk` (the old landmark drawings) is no longer used.

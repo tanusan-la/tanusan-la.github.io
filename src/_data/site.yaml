@@ -6,7 +6,7 @@
 
 name: "Tounou Chanthavongsa"
 nickname: "Tanu"            # shown after your name; leave empty to hide
-role: "Youth Development & AI Literacy Programme Lead"
+role: "Environmental and Social Consultant · People Development · AI Literacy"
 tagline: "I design and coordinate youth programmes and AI literacy training in Lao PDR and across Southeast Asia."
 location: "Vientiane, Lao PDR"
 
@@ -20,14 +20,14 @@ key_facts:
     label: "Outstanding AI Master Trainer, AI Ready ASEAN, 2026"   # leave empty to hide
 
 # Used for the <title>, search results and link previews (plain text).
-description: "Tounou Chanthavongsa: youth development and AI literacy programme lead in Lao PDR. Selected programmes, full archive and CV."
+description: "Tounou (Tanu) Chanthavongsa, early-career environmental and social consultant in Lao PDR. He also designs training and leadership programmes and teaches AI literacy."
 
 # Full public URL once published (used for link previews). Leave empty until then.
 url: ""
 
 # Profile photo shown above your name. Put a square-ish photo (at least 400×400 px)
 # at this path; it is resized and optimized automatically. Hidden until the file exists.
-photo: "assets/img/src/profile.jpg"
+photo: "assets/img/src/profile-tanu.jpg"
 photo_alt: "Portrait of Tounou Chanthavongsa"
 
 # Two letters for the browser-tab icon.
@@ -43,13 +43,137 @@ cv_pdf: "assets/files/cv.pdf"
 # Social profiles — ONLY the ones you use. Icons appear in this order.
 # network = a Simple Icons slug (https://simpleicons.org), e.g. github, facebook,
 #   instagram, x, behance, youtube. LinkedIn uses src/assets/icons/linkedin.svg.
+#   sub = the short line under each name in the "Connect with me" card.
+#   icon = optional Lucide icon instead of a brand logo (used for email).
 socials:
   - network: linkedin
     label: LinkedIn
+    sub: "Career and experience"
     url: https://www.linkedin.com/in/tounou-chanthavongsa-72378027b/
+  - network: whatsapp
+    label: WhatsApp
+    sub: "Quick message"
+    url: https://wa.me/message/QDMODUXVMJR4D1
+  - network: email
+    icon: mail
+    label: Email
+    sub: "Work enquiries and partnerships"
+    url: "mailto:noochanthavongsa@gmail.com"
   - network: instagram
     label: Instagram
+    sub: "Projects and events"
     url: https://www.instagram.com/the_guru_tanusan/
   - network: facebook
     label: Facebook
+    sub: "Community updates"
     url: https://www.facebook.com/TouNou1234321
+
+# ── Home page (digital business card) ───────────────────────────
+greeting: "ສະບາຍດີ"   # Lao "hello", shown as a small tag before the intro
+hello: "I'm Tanu, an early-career environmental and social consultant. I also design training and leadership programmes and teach AI literacy across Lao PDR."
+languages: "Lao · Thai · English · Japanese"
+# "Save contact" button. The file lives in src/assets/files/.
+vcard: "assets/files/tounou-chanthavongsa.vcf"
+
+# Three areas of work. tone = green | amber | blue. art = file in src/_includes/art/.
+# icon = Lucide icon name. link = where "View ..." goes (#cv, #projects or /archive/).
+areas:
+  - tone: green
+    art: environment
+    icon: leaf
+    tag: "Environment"
+    title: "Environment & social inclusion"
+    short: "Environment & social inclusion"
+    text: "Environmental and social consulting support at Earth Systems. Builds on a degree in Community and Rural Development, community health work with PFHA and YSEALI training in natural resources management."
+    skills: ["Community consultation", "Stakeholder coordination", "GIS mapping", "Monitoring & reporting"]
+    link_text: "View experience"
+    link: "#cv"
+  - tone: amber
+    art: youth
+    icon: users
+    tag: "People"
+    title: "People & leadership development"
+    short: "People & leadership"
+    text: "Designs and runs training and leadership programmes for young people and communities. First-cohort member of the UN Youth Advisory Board in Lao PDR, with roles at Global Shapers, UNICEF and the ASEAN Youth Organization."
+    skills: ["Programme design", "Workshop facilitation", "Training of trainers", "Grant proposals"]
+    link_text: "View programmes"
+    link: "/archive/"
+  - tone: blue
+    art: ai
+    icon: sparkles
+    tag: "AI & digital"
+    title: "AI & digital literacy"
+    short: "AI & digital literacy"
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, which trained and engaged 5,000+ learners, and for AIM ASEAN, which brought AI to small businesses."
+    skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
+    link_text: "View projects"
+    link: "#projects"
+
+# Highlight numbers under the areas. count = number to animate (optional).
+highlights:
+  - tone: amber
+    value: "5,000+"
+    count: 5000
+    suffix: "+"
+    label: "children, youth and adults trained, led or advised"
+  - tone: blue
+    value: "2026–28"
+    label: "UN Youth Advisory Board"
+  - tone: green
+    value: "3"
+    label: "countries of study"
+
+# "My path so far" roadmap. now: true marks the current stop.
+roadmap_intro: "Key steps, from youth education to environmental and social work."
+roadmap:
+  - year: "2020"
+    tone: amber
+    icon: school
+    title: "Youth education"
+    text: "Project manager and trainer, Children's Education and Culture Centre"
+  - year: "2023"
+    tone: blue
+    icon: plane
+    title: "Study in Japan"
+    text: "RISE Program, University of the Ryukyus, on a JASSO scholarship"
+  - year: "2024"
+    tone: amber
+    icon: megaphone
+    title: "Regional youth voice"
+    text: "UNICEF Young People's Action Team, later Co-Chair"
+  - year: "2025"
+    tone: blue
+    icon: sparkles
+    title: "AI literacy at scale"
+    text: "AIM ASEAN and AI Ready ASEAN; YSEALI fellowship in the USA"
+  - year: "2026"
+    tone: green
+    icon: leaf
+    now: true
+    title: "Environmental and social work"
+    text: "Joined Earth Systems; UN Youth Advisory Board"
+
+# "Networks I'm part of" strip under the roadmap.
+# logo = official file in src/assets/img/logos/ (SVG or PNG). Until the file exists, the name shows as a badge.
+networks:
+  # Sorted by start year (Master Archive / cv.yaml)
+  - name: "Children's Education and Culture Centre"  # Aug 2020
+    logo: "assets/img/logos/cecc.png"
+  - name: "UNICEF Young People's Action Team"  # Dec 2024
+    logo: "assets/img/logos/unicef.png"
+  - name: "AIM ASEAN"  # Jan 2025
+    logo: "assets/img/logos/aim-asean.png"
+  - name: "YSEALI"  # Apr 2025
+    logo: "assets/img/logos/yseali.png"
+  - name: "Young Entrepreneur Squad"  # May 2025
+    logo: "assets/img/logos/young-entrepreneur-squad.png"
+  - name: "Global Shapers Vientiane Hub"  # Aug 2025
+    logo: "assets/img/logos/global-shapers.png"
+  - name: "ASEAN Youth Organization"  # Oct 2025
+    logo: "assets/img/logos/ayo.png"
+  - name: "AI Ready ASEAN"  # Oct 2025
+    logo: "assets/img/logos/ai-ready-asean.png"
+  - name: "Pocket Museum"  # Nov 2025
+    logo: "assets/img/logos/pocket-museum.png"
+  - name: "UN Youth Advisory Board, Lao PDR"  # Jul 2026
+    logo: "assets/img/logos/un-lao-pdr.svg"

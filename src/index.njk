@@ -2,62 +2,107 @@
 layout: base.njk
 permalink: /
 ---
-{%- set sections = [
-  { id: "about", label: "About" },
-  { id: "projects", label: "Projects" },
-  { id: "cv", label: "CV" }
-] -%}
-<div class="layout">
-  <header class="intro">
-    <div>
-      {%- if site.photo | fileExists %}
-      {% thumbnail site.photo, site.photo_alt or ("Photo of " ~ site.name), "128px", "avatar" %}
-      {%- endif %}
-      <h1 class="name"><a href="/">{{ site.name }}{% if site.nickname %} <span class="nick">({{ site.nickname }})</span>{% endif %}</a></h1>
-      <p class="role">{{ site.role }}</p>
-      <p class="tagline fold">{{ site.tagline }}</p>
-      {%- if site.location %}
-      <p class="location fold">{% icon "map-pin" %}<span>{{ site.location }}</span></p>
-      {%- endif %}
+{#- Home = digital business card (left: profile + connect) and areas, highlights, roadmap,
+    then About, Projects and CV (right). Content comes from src/_data and src/content. -#}
+<div class="wrap">
+  <header class="side">
+    <section class="card profile" aria-label="Profile">
+      <div class="band" aria-hidden="true"></div>
+      <div class="who">
+        {%- if site.photo | fileExists %}
+        {% thumbnail site.photo, site.photo_alt or ("Photo of " ~ site.name), "84px", "avatar" %}
+        {%- endif %}
+        <div>
+          <h1 class="name">{{ site.name }}</h1>
+          {%- if site.location %}<p class="loc">{% icon "map-pin" %}{{ site.location }}</p>{% endif %}
+        </div>
+      </div>
+      <p class="hello">{% if site.greeting %}<span class="lao" lang="lo">{{ site.greeting }}</span> {% endif %}{{ site.hello }}</p>
+      <ul class="areas" aria-label="Areas of work">
+        {%- for a in site.areas %}<li class="t-{{ a.tone }}">{{ a.short }}</li>{% endfor %}
+      </ul>
+      {%- if site.languages %}<p class="langs">{% icon "languages" %}<span><span class="sr-only">Languages: </span>{{ site.languages }}</span></p>{% endif %}
+      <div class="actions">
+        {%- if site.vcard | fileExists %}
+        <a class="btn btn-primary" href="/{{ site.vcard }}" download>{% icon "user-plus" %}Save contact</a>
+        {%- endif %}
+        {%- if site.cv_pdf | fileExists %}
+        <a class="btn" href="/{{ site.cv_pdf }}" download>{% icon "download" %}Download CV</a>
+        {%- endif %}
+      </div>
+    </section>
 
-      <nav class="nav nav-desktop" aria-label="Sections">
-        <ul>
-          {%- for s in sections %}
-          <li><a href="#{{ s.id }}" data-nav><span class="nav-line" aria-hidden="true"><span class="nav-fill"></span></span>{{ s.label }}</a></li>
-          {%- endfor %}
-        </ul>
-      </nav>
-    </div>
-
-    {% include "scene.njk" %}
-
-    {% include "contact.njk" %}
-  </header>
-
-  <nav class="nav nav-mobile" aria-label="Sections">
-    <ul>
-      {%- for s in sections %}
-      <li><a href="#{{ s.id }}" data-nav>{{ s.label }}</a></li>
-      {%- endfor %}
-    </ul>
-  </nav>
-
-  <main id="content" tabindex="-1">
-    <section id="about" class="section" aria-labelledby="about-heading">
-      <h2 id="about-heading" class="section-heading">About</h2>
-      {%- if site.key_facts and site.key_facts.length %}
-      <ul class="key-facts" aria-label="Key facts">
-        {%- for f in site.key_facts %}
-        <li><strong>{{ f.value }}</strong> <span>{{ f.label }}</span></li>
+    {%- if site.socials.length %}
+    <section class="card connect" aria-labelledby="connect-heading">
+      <h2 id="connect-heading" class="label">Connect with me</h2>
+      <ul class="rows">
+        {%- for s in site.socials %}
+        {%- set ic = s.icon if s.icon else "brand:" ~ s.network %}
+        <li><a href="{{ s.url }}" rel="me"><span class="chip c-{{ s.network }}">{% icon ic %}</span><span>{{ s.label }}{% if s.sub %}<span class="sub">{{ s.sub }}</span>{% endif %}</span>{% icon "chevron-right", "icon go" %}</a></li>
         {%- endfor %}
       </ul>
-      {%- endif %}
+    </section>
+    {%- endif %}
+  </header>
+
+  <main id="content" class="main" tabindex="-1">
+    <h2 class="section-h">Areas of work</h2>
+    <div class="pillars">
+      {%- for a in site.areas %}
+      <article class="card pillar t-{{ a.tone }}">
+        <div class="art">{% include "art/" ~ a.art ~ ".svg" %}</div>
+        <div class="p-body">
+          <span class="tag">{% icon a.icon %}{{ a.tag }}</span>
+          <h3>{{ a.title }}</h3>
+          <p>{{ a.text }}</p>
+          {%- if a.skills %}
+          <ul class="p-skills" aria-label="Skills">{% for s in a.skills %}<li>{{ s }}</li>{% endfor %}</ul>
+          {%- endif %}
+          {%- if a.link %}<a class="p-more" href="{{ a.link }}">{{ a.link_text }}{% icon "chevron-right" %}</a>{% endif %}
+        </div>
+      </article>
+      {%- endfor %}
+    </div>
+
+    {%- if site.highlights %}
+    <ul class="facts" aria-label="Highlights">
+      {%- for f in site.highlights %}
+      <li class="t-{{ f.tone }}"><strong{% if f.count %} data-count="{{ f.count }}" data-suffix="{{ f.suffix }}"{% endif %}>{{ f.value }}</strong><span>{{ f.label }}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+
+    {%- if site.roadmap %}
+    <h2 class="section-h" id="path-heading">My path so far</h2>
+    {%- if site.roadmap_intro %}<p class="section-p">{{ site.roadmap_intro }}</p>{% endif %}
+    <section class="card road" aria-labelledby="path-heading">
+      <ol class="stops">
+        {%- for r in site.roadmap %}
+        <li class="stop t-{{ r.tone }}{% if r.now %} now{% endif %}"><span class="pin">{% icon r.icon %}</span><div><span class="year">{{ r.year }}{% if r.now %}<span class="sr-only"> (now)</span>{% endif %}</span><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div></li>
+        {%- endfor %}
+      </ol>
+    </section>
+    {%- endif %}
+
+    {%- if site.networks %}
+    <section class="card networks" aria-labelledby="networks-heading">
+      <h2 id="networks-heading" class="label">Networks I'm part of</h2>
+      <ul class="logos">
+        {%- for n in site.networks %}
+        <li>{% if n.logo | fileExists %}<img src="/{{ n.logo }}" alt="{{ n.name }}" loading="lazy">{% else %}<span class="logo-name">{{ n.name }}</span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
+    </section>
+    {%- endif %}
+
+    <section id="about" class="card section" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="section-heading">About</h2>
       <div class="prose">
         {% renderFile "./src/content/about.md" %}
       </div>
     </section>
 
-    <section id="projects" class="section" aria-labelledby="projects-heading">
+    <section id="projects" class="card section" aria-labelledby="projects-heading">
       <h2 id="projects-heading" class="section-heading">Projects</h2>
       <ol class="entries">
         {#- asyncEach (not for): the card uses the async thumbnail shortcode -#}
@@ -68,7 +113,7 @@ permalink: /
       <p class="more-link"><a class="text-link" href="/archive/"><span>See all {{ collections.archiveRows.length }} programmes, roles and awards</span>{% icon "arrow-right" %}</a></p>
     </section>
 
-    <section id="cv" class="section" aria-labelledby="cv-heading">
+    <section id="cv" class="card section" aria-labelledby="cv-heading">
       <div class="section-head">
         <h2 id="cv-heading" class="section-heading">CV</h2>
         {%- if site.cv_pdf | fileExists %}
@@ -80,7 +125,7 @@ permalink: /
 
       {#- One CV entry. Entries past `show` (default 3) per section fold into "Show N earlier". -#}
       {%- macro cvEntry(job) %}
-        <li class="entry reveal">
+        <li class="entry">
           <p class="entry-date">{{ job.start }}{% if job.start and job.end %} – {% endif %}{{ job.end }}</p>
           <div class="entry-body">
             <h4 class="entry-title">{{ job.title }}</h4>
