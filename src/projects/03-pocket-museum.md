@@ -1,5 +1,6 @@
 ---
 order: 3
+featured: true
 category: Programme
 title: "Pocket Museum"
 type: "Regional youth project"

@@ -33,6 +33,7 @@ The archive page lists every highlight project automatically, plus the rows in `
 **Placeholders.** Any text written `[[like this]]` is a placeholder. It shows with a dashed yellow outline on the site. Replace it with your own text and delete the brackets. `npm test` reports how many placeholders are left, and you can search `src/` for `[[` to find them.
 
 **Projects.** To add a project, copy `src/projects/01-example-project.md`, rename it, and edit the front matter:
+- `featured: true` shows the project on the home page (keep it to about four). Every project appears in the archive.
 - `order` sets the position in the list, `draft: true` hides a project, and `results` and `links` are optional.
 - Work with no code or screenshots fits too: leave `thumbnail` and `links` empty.
 - **Images:** put the original in `src/assets/img/src/` and set `thumbnail: "assets/img/src/name.jpg"` and `thumbnail_alt`. The build makes resized AVIF, WebP and JPEG versions automatically.

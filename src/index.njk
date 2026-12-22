@@ -4,6 +4,19 @@ permalink: /
 ---
 {#- Home = digital business card (left: profile + connect) and areas, highlights, roadmap,
     then About, Projects and CV (right). Content comes from src/_data and src/content. -#}
+{#- One menu: a bar at the bottom on phones, a pill at the top on desktop. -#}
+<nav class="menu" aria-label="Page">
+  <a href="#work">{% icon "briefcase" %}Work</a>
+  <a class="wide-only" href="#path">{% icon "map" %}Path</a>
+  <a href="#projects">{% icon "folder-open" %}Projects</a>
+  <a href="#cv">{% icon "file-text" %}CV</a>
+  {%- for s in site.socials %}{% if s.network == "whatsapp" %}
+  <a class="phone-only" href="{{ s.url }}">{% icon "brand:whatsapp" %}{{ s.label }}</a>
+  {%- endif %}{% endfor %}
+  {%- if site.vcard | fileExists %}
+  <a class="phone-only save" href="/{{ site.vcard }}" download>{% icon "user-plus" %}Save<span class="sr-only"> contact</span></a>
+  {%- endif %}
+</nav>
 <div class="wrap">
   <header class="side">
     <section class="card profile" aria-label="Profile">
@@ -43,10 +56,24 @@ permalink: /
       </ul>
     </section>
     {%- endif %}
+
+    {#- Desktop only: stays in view once the two cards above have scrolled away. -#}
+    <section class="card mini" aria-label="Quick contact">
+      <div class="mini-who">
+        {%- if site.photo | fileExists %}
+        {% thumbnail site.photo, "", "48px", "mini-photo" %}
+        {%- endif %}
+        <p><strong>{{ site.name }}</strong><span>{{ site.location }}</span></p>
+      </div>
+      <div class="actions">
+        {%- if site.vcard | fileExists %}<a class="btn btn-primary" href="/{{ site.vcard }}" download>{% icon "user-plus" %}Save contact</a>{% endif %}
+        {%- for s in site.socials %}{% if s.network == "linkedin" %}<a class="btn" href="{{ s.url }}" rel="me">{% icon "brand:linkedin" %}{{ s.label }}</a>{% endif %}{% endfor %}
+      </div>
+    </section>
   </header>
 
   <main id="content" class="main" tabindex="-1">
-    <h2 class="section-h">Areas of work</h2>
+    <h2 class="section-h" id="work">Areas of work</h2>
     <div class="pillars">
       {%- for a in site.areas %}
       <article class="card pillar t-{{ a.tone }}">
@@ -73,9 +100,9 @@ permalink: /
     {%- endif %}
 
     {%- if site.roadmap %}
-    <h2 class="section-h" id="path-heading">My path so far</h2>
+    <h2 class="section-h" id="path">My path so far</h2>
     {%- if site.roadmap_intro %}<p class="section-p">{{ site.roadmap_intro }}</p>{% endif %}
-    <section class="card road" aria-labelledby="path-heading">
+    <section class="card road" aria-labelledby="path">
       <ol class="stops">
         {%- for r in site.roadmap %}
         <li class="stop t-{{ r.tone }}{% if r.now %} now{% endif %}"><span class="pin">{% icon r.icon %}</span><div><span class="year">{{ r.year }}{% if r.now %}<span class="sr-only"> (now)</span>{% endif %}</span><h3>{{ r.title }}</h3><p>{{ r.text }}</p></div></li>
@@ -86,12 +113,19 @@ permalink: /
 
     {%- if site.networks %}
     <section class="card networks" aria-labelledby="networks-heading">
-      <h2 id="networks-heading" class="label">Networks I'm part of</h2>
+      <h2 id="networks-heading" class="label">Organisations I've worked and studied with</h2>
+      {%- macro logoItem(n) %}
+        <li>{% if n.logo | fileExists %}<img src="/{{ n.logo }}" alt="" loading="lazy">{% endif %}<span>{{ n.name }}</span></li>
+      {%- endmacro %}
       <ul class="logos">
-        {%- for n in site.networks %}
-        <li>{% if n.logo | fileExists %}<img src="/{{ n.logo }}" alt="{{ n.name }}" loading="lazy">{% else %}<span class="logo-name">{{ n.name }}</span>{% endif %}</li>
-        {%- endfor %}
+        {%- for n in site.networks %}{% if n.main %}{{ logoItem(n) }}{% endif %}{% endfor %}
       </ul>
+      <details class="more">
+        <summary>More organisations</summary>
+        <ul class="logos">
+          {%- for n in site.networks %}{% if not n.main %}{{ logoItem(n) }}{% endif %}{% endfor %}
+        </ul>
+      </details>
     </section>
     {%- endif %}
 
@@ -106,7 +140,7 @@ permalink: /
       <h2 id="projects-heading" class="section-heading">Projects</h2>
       <ol class="entries">
         {#- asyncEach (not for): the card uses the async thumbnail shortcode -#}
-        {%- asyncEach p in collections.projects %}
+        {%- asyncEach p in collections.featuredProjects %}
         {% include "project-card.njk" %}
         {%- endeach %}
       </ol>
@@ -114,56 +148,25 @@ permalink: /
     </section>
 
     <section id="cv" class="card section" aria-labelledby="cv-heading">
-      <div class="section-head">
-        <h2 id="cv-heading" class="section-heading">CV</h2>
-        {%- if site.cv_pdf | fileExists %}
-        <a class="text-link" href="/{{ site.cv_pdf }}" download>{% icon "file-down" %}<span>Download CV <span class="muted">(PDF)</span></span></a>
-        {%- else %}
-        <p class="hint">[[Download CV link appears once you add src/assets/files/cv.pdf]]</p>
-        {%- endif %}
-      </div>
-
-      {#- One CV entry. Entries past `show` (default 3) per section fold into "Show N earlier". -#}
-      {%- macro cvEntry(job) %}
+      <h2 id="cv-heading" class="section-heading">Latest roles</h2>
+      {#- The latest three roles only; the PDF has the full CV. -#}
+      <ol class="entries">
+        {%- for job in cv.sections[0].items.slice(0, 3) %}
         <li class="entry">
           <p class="entry-date">{{ job.start }}{% if job.start and job.end %} – {% endif %}{{ job.end }}</p>
           <div class="entry-body">
-            <h4 class="entry-title">{{ job.title }}</h4>
+            <h3 class="entry-title">{{ job.title }}</h3>
             <p class="entry-org">{% if job.url %}<a href="{{ job.url }}">{{ job.org }}</a>{% else %}{{ job.org }}{% endif %}</p>
             {%- if job.summary %}<p>{{ job.summary }}</p>{% endif %}
-            {%- if job.highlights and job.highlights.length %}
-            <ul class="bullets">
-              {%- for h in job.highlights %}<li>{{ h }}</li>{% endfor %}
-            </ul>
-            {%- endif %}
           </div>
         </li>
-      {%- endmacro %}
-      {%- for sec in cv.sections %}
-      {%- set show = sec.show or 3 %}
-      <h3 class="sub-heading">{{ sec.heading }}</h3>
-      <ol class="entries">
-        {%- for job in sec.items.slice(0, show) %}{{ cvEntry(job) }}{% endfor %}
-      </ol>
-      {%- if sec.items.length > show %}
-      <details class="more">
-        <summary>Show {{ sec.items.length - show }} earlier {{ "entry" if sec.items.length - show == 1 else "entries" }}</summary>
-        <ol class="entries">
-          {%- for job in sec.items.slice(show) %}{{ cvEntry(job) }}{% endfor %}
-        </ol>
-      </details>
-      {%- endif %}
-      {%- endfor %}
-
-      <h3 class="sub-heading">Skills</h3>
-      <dl class="skills">
-        {%- for g in cv.skills %}
-        <div class="skill-group">
-          <dt>{{ g.group }}</dt>
-          <dd><ul class="chips">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul></dd>
-        </div>
         {%- endfor %}
-      </dl>
+      </ol>
+      {%- if site.cv_pdf | fileExists %}
+      <a class="btn btn-primary cv-btn" href="/{{ site.cv_pdf }}" download>{% icon "download" %}Download full CV (PDF)</a>
+      {%- else %}
+      <p class="hint">[[Download CV link appears once you add src/assets/files/cv.pdf]]</p>
+      {%- endif %}
     </section>
 
     <footer class="site-footer">

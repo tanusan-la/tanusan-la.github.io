@@ -5,6 +5,11 @@
 #  Fields: year (used for sorting, e.g. "2026" or "2025–2026"), title, org, role, category, url (optional)
 # ─────────────────────────────────────────────────────────────
 
+- { year: "2026–present", title: "Environmental and social consulting", org: "Earth Systems, Vientiane Office", role: "Intern", category: Work }
+- { year: "2026–2027", title: "Young Entrepreneur Squad", org: "American Center Vientiane", role: "Secretary", category: Leadership }
+- { year: "2026", title: "YSEALI Summit 2026, Cybersecurity track", org: "Young Southeast Asian Leaders Initiative, Manila", role: "Participant", category: Training }
+- { year: "2026", title: "FAO Youth Talk: Youth Actions for the Future", org: "FAO and Lao Farmer Association, Vientiane", role: "Panel speaker", category: Representation }
+- { year: "2026", title: "AI and digital transformation programmes", org: "XM Technovator", role: "AI Project Coordinator and Officer (part-time)", category: Work }
 - { year: "2026", title: "Asia Pacific Internet Governance Academy (APIGA)", org: "Busan, Republic of Korea", role: "Selected participant", category: Training }
 - { year: "2026", title: "Regional Youth Anti-Corruption Workshop", org: "C4 Center, UNODC and SEA-ACN, Kuala Lumpur", role: "AYO Laos representative", category: Representation }
 - { year: "2026", title: "Joint advocacy event on technology-facilitated gender-based violence", org: "UNDP, UNFPA, UNICEF and the Ministry of Technology and Communications", role: "Youth representative", category: Representation }
@@ -15,10 +20,10 @@
 - { year: "2026", title: "Outstanding AI Master Trainer", org: "AI Ready ASEAN, Lao PDR", role: "2nd place", category: Award }
 - { year: "2025–2026", title: "Young Entrepreneur Squad", org: "American Center Vientiane", role: "Lead Coordinator and Technical Operations", category: Work }
 - { year: "2025–present", title: "Global Shapers Community Vientiane Hub", org: "World Economic Forum initiative", role: "Vice Curator", category: Leadership }
-- { year: "2025–present", title: "ASEAN Youth Organization, Laos", org: "ASEAN Youth Organization", role: "Impact Manager", category: Leadership }
 - { year: "2025", title: "JSA-ASEAN Biennial Conference", org: "Lao PDR", role: "Organising team member", category: Programme }
 - { year: "2025", title: "Youth Network on Drugs Prevention Program", org: "Cambodia and Thailand", role: "Laos representative", category: Representation }
 - { year: "2025", title: "YSEALI Academic Fellows Program", org: "California State University, Chico", role: "Fellow", category: Study }
+- { year: "2025–2026", title: "Short courses in cybersecurity and internet governance", org: "APNIC Academy, ICANN, Internet Society and ASEAN Foundation", role: "Completed", category: Training }
 - { year: "2025", title: "Digital and green media capacity building", org: "GAMCIL: CARE International and Lao Journalists' Association", role: "Trainee", category: Training }
 - { year: "2024–2025", title: "Young People's Action Team", org: "UNICEF East Asia & Pacific", role: "Member; Co-Chair in final term", category: Leadership }
 - { year: "2024–2025", title: "Young Money Mind", org: "Youth micro-grant project", role: "Project Lead; financial literacy workshop for 50 students", category: Programme }

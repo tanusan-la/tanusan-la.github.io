@@ -84,6 +84,13 @@ export default function (eleventyConfig) {
       .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
   );
 
+  // Home page shows only projects marked `featured: true`; the archive lists all of them.
+  eleventyConfig.addCollection("featuredProjects", (api) =>
+    api.getFilteredByGlob("src/projects/*.md")
+      .filter((p) => !p.data.draft && p.data.featured)
+      .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
+  );
+
   // Archive table rows: highlight projects + src/_data/archive.yaml, newest first.
   // Newest first by start year; within a year, ongoing/later-ending items first ("present" = 9999).
   const yearKey = (y = "") => {

@@ -1,5 +1,6 @@
 ---
 order: 2.5
+featured: true
 category: Leadership
 title: "Youth Advisory Board to the UN Country Team"
 type: "Advisory role"

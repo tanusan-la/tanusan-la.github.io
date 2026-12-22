@@ -4,6 +4,9 @@
 #  Entry fields: title, org, url (optional), start, end, summary, highlights[]
 # ─────────────────────────────────────────────────────────────
 
+# Opening line of the printed CV
+summary: "Community and rural development graduate working in environmental and social consulting. Experienced in stakeholder coordination, community consultation, data management and analysis, youth training and AI literacy."
+
 sections:
   - heading: "Experience"
     items:
@@ -11,7 +14,7 @@ sections:
         org: "Earth Systems, Vientiane Office"
         start: "Sep 2026"
         end: "Present"
-        summary: "Supporting environmental and social consulting projects and office operations."
+        summary: "Stakeholder coordination, data management and analysis, and community consultation for environmental and social consulting projects."
 
       - title: "AI Project Coordinator and Officer (part-time)"
         org: "XM Technovator"
@@ -29,6 +32,7 @@ sections:
         end: "Aug 2026"
         summary: "National AI literacy training for students, educators, parents and communities."
         highlights:
+          - "Trained 3,762 people directly across education, institutions and the public"
           - "Recognised 2nd Place, Outstanding AI Master Trainer in Lao PDR"
 
       - title: "Project Coordinator and Lead Trainer"
@@ -36,6 +40,8 @@ sections:
         start: "Jan 2025"
         end: "Sep 2026"
         summary: "Coordinated a nationwide AI training rollout for MSMEs using a training-of-trainers model."
+        highlights:
+          - "Trained 812 people directly from businesses, MSMEs, government and the private sector"
 
       - title: "Lead Coordinator and Technical Operations"
         org: "Young Entrepreneur Squad, American Center Vientiane"
@@ -74,18 +80,35 @@ sections:
         start: "Jul 2026"
         end: "Jul 2028"
         summary: "Appointed by the UN Resident Coordinator to the 10-member board advising the UN Country Team on youth priorities."
+        highlights:
+          - "Panel speaker, FAO Youth Talk for World Food Day, November 2026"
 
       - title: "Vice Curator; previously Impact Officer"
         org: "Global Shapers Community Vientiane Hub"
         start: "Aug 2025"
         end: "Present"
         summary: "Support the Curator on strategy, governance, member engagement and partnerships."
+        highlights:
+          - "Led the Hub's part in a three-day youth training for International Children's Day 2026"
+          - "Led the design and launch of the Hub website"
 
-      - title: "Impact Manager"
-        org: "ASEAN Youth Organization, Laos"
+      - title: "Secretary"
+        org: "Young Entrepreneur Squad, American Center Vientiane"
+        start: "2026"
+        end: "2027"
+        summary: "Oversee the communication, organising and mentor coordination teams."
+
+      - title: "Youth Champion Mentor and Trainer"
+        org: "Sinxay Project, UNICEF Lao PDR and Lao Youth Union"
         start: "Oct 2025"
-        end: "Present"
-        summary: "Monitor and evaluate youth initiatives and align local work with regional strategy."
+        end: "Oct 2026"
+        summary: "Mentored 76 secondary students, delivered leadership and advocacy training and supported student-led community projects."
+
+      - title: "Regional Project Lead"
+        org: "Pocket Museum, YSEALI AFP Small Grants"
+        start: "Nov 2025"
+        end: "Feb 2026"
+        summary: "Led a four-country team on nature-based mental wellness, reaching 150+ people in person and 3,000+ online."
 
       - title: "Member; Co-Chair in the final term"
         org: "Young People's Action Team, UNICEF East Asia & Pacific"
@@ -119,12 +142,26 @@ sections:
         end: "Sep 2024"
         summary: "36 credits in Japanese language, international sociology, cultural studies and global leadership."
 
-  - heading: "Awards"
+  - heading: "International programmes and training"
     items:
-      - title: "Selected Participant, YSEALI Summit 2026"
+      - title: "YSEALI Summit 2026, Cybersecurity track"
         org: "Young Southeast Asian Leaders Initiative, Manila, Philippines"
         start: ""
+        end: "Dec 2026"
+
+      - title: "Asia Pacific Internet Governance Academy (APIGA)"
+        org: "Busan, Republic of Korea"
+        start: ""
+        end: "Jul 2026"
+        summary: "Policy sessions on internet and AI governance, and a Model ICANN simulation."
+
+      - title: "Short courses in cybersecurity and internet governance"
+        org: "APNIC Academy, ICANN, Internet Society and ASEAN Foundation"
+        start: "2025"
         end: "2026"
+
+  - heading: "Awards"
+    items:
       - title: "2nd Place, Outstanding AI Master Trainer"
         org: "AI Ready ASEAN Programme, Lao PDR"
         start: ""
@@ -141,10 +178,12 @@ sections:
 
 skills:
   - group: "Programmes"
-    items: ["Grant proposal writing", "Programme design", "Monitoring and reporting", "Stakeholder coordination"]
+    items: ["Grant proposal writing", "Programme design", "Monitoring and evaluation", "Reporting"]
+  - group: "Community and research"
+    items: ["Stakeholder coordination", "Community consultation", "Data management and analysis", "Field interviews", "Lao–English interpretation"]
   - group: "Training"
     items: ["AI literacy", "Workshop facilitation", "Youth mentoring", "Training of trainers"]
   - group: "Digital"
-    items: ["Canva", "Adobe tools", "Microsoft Office", "Google Workspace", "Web content and CMS", "GIS mapping"]
+    items: ["Canva", "Adobe tools", "Microsoft Office", "Google Workspace", "Website development and CMS", "GIS mapping", "Cybersecurity basics"]
   - group: "Languages"
     items: ["Lao (native)", "Thai (fluent)", "English (upper-intermediate)", "Japanese (pre-intermediate)"]

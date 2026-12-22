@@ -12,8 +12,8 @@ location: "Vientiane, Lao PDR"
 
 # Three proof points shown at the top of About. Keep each label short.
 key_facts:
-  - value: "5,000+"
-    label: "learners trained and engaged in AI literacy"
+  - value: "4,500+"
+    label: "people trained directly in AI literacy"
   - value: "UN Youth Advisory Board"
     label: "first cohort member, Lao PDR, 2026–2028"
   - value: "2nd Place"
@@ -75,17 +75,17 @@ languages: "Lao · Thai · English · Japanese"
 # "Save contact" button. The file lives in src/assets/files/.
 vcard: "assets/files/tounou-chanthavongsa.vcf"
 
-# Three areas of work. tone = green | amber | blue. art = file in src/_includes/art/.
+# Three areas of work. tone = navy | amber | blue. art = file in src/_includes/art/.
 # icon = Lucide icon name. link = where "View ..." goes (#cv, #projects or /archive/).
 areas:
-  - tone: green
+  - tone: navy
     art: environment
     icon: leaf
     tag: "Environment"
     title: "Environment & social inclusion"
     short: "Environment & social inclusion"
     text: "Environmental and social consulting support at Earth Systems. Builds on a degree in Community and Rural Development, community health work with PFHA and YSEALI training in natural resources management."
-    skills: ["Community consultation", "Stakeholder coordination", "GIS mapping", "Monitoring & reporting"]
+    skills: ["Community consultation", "Stakeholder coordination", "Data analysis", "GIS mapping"]
     link_text: "View experience"
     link: "#cv"
   - tone: amber
@@ -94,7 +94,7 @@ areas:
     tag: "People"
     title: "People & leadership development"
     short: "People & leadership"
-    text: "Designs and runs training and leadership programmes for young people and communities. First-cohort member of the UN Youth Advisory Board in Lao PDR, with roles at Global Shapers, UNICEF and the ASEAN Youth Organization."
+    text: "Designs and runs training and leadership programmes for young people and communities. First-cohort member of the UN Youth Advisory Board in Lao PDR, with roles at Global Shapers, UNICEF and the Young Entrepreneur Squad."
     skills: ["Programme design", "Workshop facilitation", "Training of trainers", "Grant proposals"]
     link_text: "View programmes"
     link: "/archive/"
@@ -104,7 +104,7 @@ areas:
     tag: "AI & digital"
     title: "AI & digital literacy"
     short: "AI & digital literacy"
-    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, which trained and engaged 5,000+ learners, and for AIM ASEAN, which brought AI to small businesses."
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. Directly trained more than 4,500 people, from students and the public to small businesses and government."
     skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
     link_text: "View projects"
     link: "#projects"
@@ -117,11 +117,12 @@ highlights:
     suffix: "+"
     label: "children, youth and adults trained, led or advised"
   - tone: blue
+    value: "3,762"
+    count: 3762
+    label: "people trained in AI literacy with AI Ready ASEAN"
+  - tone: navy
     value: "2026–28"
     label: "UN Youth Advisory Board"
-  - tone: green
-    value: "3"
-    label: "countries of study"
 
 # "My path so far" roadmap. now: true marks the current stop.
 roadmap_intro: "Key steps, from youth education to environmental and social work."
@@ -147,13 +148,14 @@ roadmap:
     title: "AI literacy at scale"
     text: "AIM ASEAN and AI Ready ASEAN; YSEALI fellowship in the USA"
   - year: "2026"
-    tone: green
+    tone: navy
     icon: leaf
     now: true
     title: "Environmental and social work"
     text: "Joined Earth Systems; UN Youth Advisory Board"
 
-# "Networks I'm part of" strip under the roadmap.
+# "Organisations I've worked and studied with", under the roadmap.
+# main: true shows a logo straight away; the rest sit under "More organisations".
 # logo = official file in src/assets/img/logos/ (SVG or PNG). Until the file exists, the name shows as a badge.
 networks:
   # Sorted by start year (Master Archive / cv.yaml)
@@ -163,25 +165,31 @@ networks:
     logo: "assets/img/logos/seeds-for-the-future.png"
   - name: "Japan Student Services Organization (JASSO)"  # Oct 2023
     logo: "assets/img/logos/jasso.png"
+    main: true
   - name: "UNICEF Young People's Action Team"  # Dec 2024
     logo: "assets/img/logos/unicef.png"
+    main: true
   - name: "AIM ASEAN"  # Jan 2025
     logo: "assets/img/logos/aim-asean.png"
   - name: "YSEALI"  # Apr 2025
     logo: "assets/img/logos/yseali.png"
+    main: true
   - name: "Young Entrepreneur Squad"  # May 2025
     logo: "assets/img/logos/young-entrepreneur-squad.png"
   - name: "Global Shapers Vientiane Hub"  # Aug 2025
     logo: "assets/img/logos/global-shapers.png"
+    main: true
   - name: "ASEAN Youth Organization"  # Oct 2025
     logo: "assets/img/logos/ayo.png"
   - name: "AI Ready ASEAN"  # Oct 2025
     logo: "assets/img/logos/ai-ready-asean.png"
+    main: true
   - name: "Sinxay mentor programme, UNICEF Lao PDR"  # Oct 2025
     logo: "assets/img/logos/sinxay.png"
   - name: "Pocket Museum"  # Nov 2025
     logo: "assets/img/logos/pocket-museum.png"
   - name: "UN Youth Advisory Board, Lao PDR"  # Jul 2026
     logo: "assets/img/logos/un-lao-pdr.svg"
+    main: true
   - name: "Asia Pacific Internet Governance Academy (APIGA)"  # Jul 2026
     logo: "assets/img/logos/apiga.png"

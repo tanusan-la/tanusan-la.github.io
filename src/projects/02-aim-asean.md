@@ -8,6 +8,7 @@ org: "ASEAN Foundation, AVPN and Google.org; implemented by XM Technovator"
 summary: "A regional programme helping micro, small and medium enterprises put AI to work. I coordinated the Lao PDR implementation."
 contribution: "Project Coordinator and Lead Trainer. I coordinated a nationwide training rollout targeting 3,850 MSMEs, delivered AI literacy sessions through a training-of-trainers cascade, helped localise the curriculum for Lao sectors, and supported stakeholder coordination and monitoring."
 results:
+  - "Trained 812 people directly from businesses, MSMEs, government and the private sector"
   - "Delivered the final training in Vang Vieng (September 2026) and completed the project handover"
 topics: ["AI for business", "Training of trainers", "Localisation"]
 thumbnail: ""
