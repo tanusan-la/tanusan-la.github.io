@@ -12,8 +12,8 @@ results:
   - "Trained 3,762 people directly across education, institutions and the public"
   - "Recognised 2nd Place, Outstanding AI Master Trainer in Lao PDR (2026)"
 topics: ["AI literacy", "Facilitation", "Programme coordination"]
-thumbnail: "assets/img/src/ai-ready-award.jpg"
-thumbnail_alt: "Tounou Chanthavongsa holding the 2nd Place award at the Lao AI Skills Dialogue 2026"
+thumbnail: "assets/img/src/ai-ready-students.jpg"
+thumbnail_alt: "Tounou Chanthavongsa standing with students after an AI Ready ASEAN training at the Faculty of Economics and Business Management"
 links:
   - { label: "ASEAN Secretariat news on AI Ready ASEAN", url: "https://asean.org/secretary-general-of-asean-discusses-groundbreaking-ai-initiative-with-asean-foundation" }
 detail_page: true
@@ -23,3 +23,5 @@ detail_page: true
 AI Ready ASEAN is an ASEAN Foundation programme supported by Google.org. In Lao PDR I worked on it through XM Technovator from October 2025 to August 2026.
 
 The sessions covered practical and responsible use of AI. I helped adapt the materials for Lao learners and changed the delivery for students, educators, parents and the public. For the Lao AI Skills Dialogue 2026, I coordinated stakeholders, prepared sessions and helped design the consultation.
+
+<div class="detail-media">{% thumbnail "assets/img/src/ai-ready-award.jpg", "Tounou Chanthavongsa holding the 2nd Place award at the Lao AI Skills Dialogue 2026", "(min-width: 44rem) 640px, 100vw" %}</div>
