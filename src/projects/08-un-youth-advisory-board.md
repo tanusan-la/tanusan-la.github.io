@@ -11,8 +11,8 @@ contribution: "Member of the first cohort, appointed by the UN Resident Coordina
 results:
   - "Panel speaker as a board member, FAO Youth Talk for World Food Day, 7 November 2026"
 topics: ["Digital transformation", "Youth participation", "Policy advice"]
-thumbnail: "assets/img/src/un-lao-flags.jpg"
-thumbnail_alt: "Tounou Chanthavongsa standing between the United Nations and Lao flags"
+thumbnail: "assets/img/src/un-youth-advisory-board.jpg"
+thumbnail_alt: "Youth Advisory Board members receiving their letters at the launch in Lao PDR"
 links:
   - { label: "UN Resident Coordinator's remarks at the board's launch", url: "https://laopdr.un.org/en/320199-launch-youth-advisory-board" }
 detail_page: true
