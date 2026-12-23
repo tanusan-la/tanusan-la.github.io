@@ -72,26 +72,29 @@ socials:
 
 # ── Home page (digital business card) ───────────────────────────
 greeting: "ສະບາຍດີ"   # Lao "hello", shown as a small tag before the intro
-hello: "I'm Tanu. I train people in AI literacy and coordinate youth programmes in Lao PDR. I'm also Vice Curator of the Global Shapers Vientiane Hub."
+headline: "AI Literacy Trainer and Project Coordinator"   # shown under the name
+hello: "I'm Tanu. I help young people and communities in Lao PDR build skills and take part in decisions that affect them. I'm also Vice Curator of the Global Shapers Vientiane Hub."
 languages: "Lao · Thai · English · Japanese"
 # "Save contact" button. The file lives in src/assets/files/.
 vcard: "assets/files/tounou-chanthavongsa.vcf"
 
-# Three areas of work. tone = navy | amber | blue. art = file in src/_includes/art/.
+# Three areas of work. tone = navy | amber | blue. photo = file in src/assets/img/src/.
 # icon = Lucide icon name. link = where "View ..." goes (#cv, #projects or /archive/).
 areas:
   - tone: blue
-    art: ai
+    photo: "assets/img/src/ai-ready-award.jpg"
+    photo_alt: "Tounou Chanthavongsa holding the 2nd Place award at the Lao AI Skills Dialogue 2026"
     icon: sparkles
     tag: "AI & digital"
     title: "AI & digital literacy"
     short: "AI & digital literacy"
-    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. I directly trained 4,574 people across the two programmes, from students and educators to small businesses and government."
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. I train students, educators, small businesses and government staff."
     skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
     link_text: "View projects"
     link: "#projects"
   - tone: navy
-    art: environment
+    photo: "assets/img/src/cleanup-first-group.jpg"
+    photo_alt: "Volunteers from the first Cleanup for Environmental Health group"
     icon: leaf
     tag: "Environment"
     title: "Environment & social inclusion"
@@ -101,7 +104,8 @@ areas:
     link_text: "View experience"
     link: "#cv"
   - tone: amber
-    art: youth
+    photo: "assets/img/src/yseali-summit-laos-booth.jpg"
+    photo_alt: "The Laos booth at the YSEALI Summit"
     icon: users
     tag: "People"
     title: "People & leadership development"
@@ -111,16 +115,16 @@ areas:
     link_text: "View programmes"
     link: "/archive/"
 
-# Highlight numbers under the areas. count = number to animate (optional).
+# Highlight results in the profile card. count = number to animate (optional).
 highlights:
   # AI training figures confirmed 22 Dec 2026: 3,762 (AI Ready ASEAN) + 812 (AIM ASEAN) = 4,574.
   - tone: blue
     value: "4,574"
     count: 4574
-    label: "people I trained directly in AI literacy, across two programmes"
+    label: "people I trained directly in AI literacy"
   - tone: navy
-    value: "2026–28"
-    label: "UN Youth Advisory Board"
+    value: "2nd Place"
+    label: "Outstanding AI Master Trainer, Lao PDR, 2026"
 
 # "My path so far" roadmap. now: true marks the current stop.
 roadmap_intro: "Key steps, from youth education to AI literacy and environmental work."

@@ -33,7 +33,7 @@ The archive page lists every highlight project automatically, plus the rows in `
 **Placeholders.** Any text written `[[like this]]` is a placeholder. It shows with a dashed yellow outline on the site. Replace it with your own text and delete the brackets. `npm test` reports how many placeholders are left, and you can search `src/` for `[[` to find them.
 
 **Projects.** To add a project, copy `src/projects/01-example-project.md`, rename it, and edit the front matter:
-- `featured: true` shows the project on the home page (keep it to about four). Every project appears in the archive.
+- `featured: true` shows the project on the home page (keep it to about five); the rest are linked under "More projects". Every project appears in the archive.
 - `order` sets the position in the list, `draft: true` hides a project, and `results` and `links` are optional.
 - Work with no code or screenshots fits too: leave `thumbnail` and `links` empty.
 - **Images:** put the original in `src/assets/img/src/` and set `thumbnail: "assets/img/src/name.jpg"` and `thumbnail_alt`. The build makes resized AVIF, WebP and JPEG versions automatically.
@@ -72,10 +72,10 @@ PATH_PREFIX=/portfolio/ npm test
 
 The home page works as a digital business card for links, QR codes and NFC cards:
 a profile card with Save contact and Download CV, a Connect with me card, three areas of work,
-highlight numbers and a visual roadmap, then About, Projects and CV.
+Projects, areas of work, a visual roadmap, About and CV.
 
 - All home-page text lives in `src/_data/site.yaml` (`socials`, `hello`, `areas`, `highlights`, `roadmap`).
-- Area illustrations: `src/_includes/art/*.svg` (drawn for this site).
+- Area photos: `photo` and `photo_alt` under `areas` in `site.yaml`. The old drawings in `src/_includes/art/` are no longer used.
 - Save contact file: `src/assets/files/tounou-chanthavongsa.vcf` (no phone number; add one if wanted).
 - Fonts: Pretendard (Latin) and Noto Sans Lao. Icons: Lucide and Simple Icons.
 - Before and after screenshots: `work/screenshots/`. Design previews: `work/preview/`.

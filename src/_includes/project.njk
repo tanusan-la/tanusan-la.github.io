@@ -34,4 +34,11 @@ layout: base.njk
     <ul class="bullets">{% for t in todo %}<li>[[{{ t }}]]</li>{% endfor %}</ul>
     {%- endif %}
   </main>
+  {%- set next = collections.projects | getNextCollectionItem(page) or collections.projects[0] %}
+  <nav class="detail-next" aria-label="More">
+    <a class="next-link" href="{{ next.url }}"><span><span class="next-label">Next project</span>{{ next.data.title }}</span>{% icon "arrow-right" %}</a>
+    {%- for s in site.socials %}{% if s.network == "email" %}
+    <a class="btn btn-primary" href="{{ s.url }}">{% icon "mail" %}Email me</a>
+    {%- endif %}{% endfor %}
+  </nav>
 </div>
