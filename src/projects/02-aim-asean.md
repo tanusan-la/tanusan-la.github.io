@@ -11,13 +11,12 @@ results:
   - "Trained 812 people directly from businesses, MSMEs, government and the private sector"
   - "Delivered the final training in Vang Vieng (September 2026) and completed the project handover"
 topics: ["AI for business", "Training of trainers", "Localisation"]
-thumbnail: ""
-thumbnail_alt: ""
+thumbnail: "assets/img/src/aim-asean-training.jpg"
+thumbnail_alt: "Tounou Chanthavongsa speaking at the AIM ASEAN pilot training"
 links:
   - { label: "Programme press release naming XM Technovator as the Lao partner", url: "https://en.prnasia.com/story/archive/4789271_AE89271_0" }
 detail_page: true
 todo:                # shown in the local preview only
-  - "Photo from a training, such as Vang Vieng"
   - "Example of how one business used what it learned"
 ---
 

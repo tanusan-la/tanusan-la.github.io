@@ -12,13 +12,12 @@ results:
   - "Trained 3,762 people directly across education, institutions and the public"
   - "Recognised 2nd Place, Outstanding AI Master Trainer in Lao PDR (2026)"
 topics: ["AI literacy", "Facilitation", "Programme coordination"]
-thumbnail: ""
-thumbnail_alt: ""
+thumbnail: "assets/img/src/ai-ready-certificate.jpg"
+thumbnail_alt: "Tounou Chanthavongsa holding a certificate beside an AI Ready ASEAN banner"
 links:
   - { label: "ASEAN Secretariat news on AI Ready ASEAN", url: "https://asean.org/secretary-general-of-asean-discusses-groundbreaking-ai-initiative-with-asean-foundation" }
 detail_page: true
 todo:                # shown in the local preview only
-  - "Photo of you training, with consent from the people in it"
   - "Certificate, photo or post for the 2nd Place award"
   - "One thing participants did differently after a session"
 ---
