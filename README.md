@@ -71,8 +71,8 @@ PATH_PREFIX=/portfolio/ npm test
 ## Home page design (December 2026)
 
 The home page works as a digital business card for links, QR codes and NFC cards:
-a profile card with Save contact and Download CV, a Connect with me card, three areas of work,
-Projects, areas of work, a visual roadmap, About and CV.
+a profile card with Save contact and Download CV, a Connect with me card,
+Projects, three areas of work, a visual roadmap, About and CV.
 
 - All home-page text lives in `src/_data/site.yaml` (`socials`, `hello`, `areas`, `highlights`, `roadmap`).
 - Area photos: `photo` and `photo_alt` under `areas` in `site.yaml`. The old drawings in `src/_includes/art/` are no longer used.
