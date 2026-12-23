@@ -99,7 +99,7 @@ main:focus { outline: none; }
 .p-more .icon { width: 1rem; height: 1rem; }
 
 /* Highlights */
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
 .facts li { border-radius: var(--r); padding: 1.25rem 1rem; background: var(--card); }
 .facts li::before { content: ""; display: block; width: 1.75rem; height: .3rem; border-radius: 1rem; background: var(--solid); margin-bottom: .75rem; }
 .facts strong { display: block; white-space: nowrap; font-size: clamp(1.1875rem, 5.2vw, 1.625rem); font-weight: 800; line-height: 1.1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ink); }
