@@ -13,6 +13,14 @@ results:
 topics: ["AI for business", "Training of trainers", "Localisation"]
 thumbnail: ""
 thumbnail_alt: ""
-links: []
+links:
+  - { label: "Programme press release naming XM Technovator as the Lao partner", url: "https://en.prnasia.com/story/archive/4789271_AE89271_0" }
 detail_page: true
+todo:                # shown in the local preview only
+  - "Photo from a training, such as Vang Vieng"
+  - "Example of how one business used what it learned"
 ---
+
+AIM ASEAN is run by the ASEAN Foundation with AVPN. XM Technovator was its local partner in Lao PDR, and I coordinated the work there from January 2025 to September 2026.
+
+I helped adapt the AI curriculum to the Lao context and to specific sectors. The 3,850 figure is the national target for the programme. The 812 people below are those I trained directly.

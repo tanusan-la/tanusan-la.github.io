@@ -14,4 +14,12 @@ thumbnail: ""
 thumbnail_alt: ""
 links: []
 detail_page: true
+todo:                # shown in the local preview only
+  - "Photo from the competition, with consent"
+  - "The winning idea, or one idea students developed"
+  - "Link to a public post or report"
 ---
+
+I led the programme at Laos Youth Club from October 2022 to February 2023. The European Union funded it, and the innovation competition brought together students from nine schools.
+
+I handled the proposal, the delivery and the final report.

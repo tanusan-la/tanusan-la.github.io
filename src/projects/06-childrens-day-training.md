@@ -14,4 +14,12 @@ thumbnail: ""
 thumbnail_alt: ""
 links: []
 detail_page: true
+todo:                # shown in the local preview only
+  - "Photo, only with consent from participants and their guardians"
+  - "One message the young people presented"
+  - "Link to a public post about the event"
 ---
+
+The National Commission for the Advancement of Women, Mothers and Children ran this activity, and I led the Hub's part in May and June 2026. The training covered climate change adaptation, safe use of technology and child participation in policy.
+
+Each group analysed an issue with a problem tree and set goals. They then built a presentation in Canva and practised pitching it.

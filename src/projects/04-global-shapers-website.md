@@ -7,10 +7,18 @@ year: "2026"
 org: "Global Shapers Community Vientiane Hub"
 summary: "The Hub's official website for its projects, members, events, updates and partner communication."
 contribution: "Project Lead and Web Development Coordinator. I designed the site structure and content, built and deployed it with Next.js, TypeScript, Tailwind CSS and Sanity CMS on Vercel, and set up a CMS workflow so members can keep it up to date."
-results: []
+results:
+  - "Built and deployed in June 2026"
+  - "Members can edit projects, events, news and partner pages without code"
 topics: ["Next.js", "Sanity CMS", "Content architecture"]
-thumbnail: ""
-thumbnail_alt: ""
-links: []            # [[Add the live website URL]] e.g. - { label: "Visit site", url: "https://…" }
+thumbnail: "assets/img/src/gsv-website-home.jpg"
+thumbnail_alt: "Home page of the Global Shapers Vientiane Hub website"
+links: []            # e.g. - { label: "Visit site", url: "https://…" }
 detail_page: true
+todo:                # shown in the local preview only
+  - "Live website URL"
 ---
+
+The site gives the Hub a public home for its projects, members and partners. I planned the sections, from About and Projects to Events and Become a Shaper, and coordinated a visual style that reflects Global Shapers branding and Lao identity.
+
+Content lives in Sanity Studio, so updating a page does not need a developer.

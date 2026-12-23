@@ -14,6 +14,15 @@ results:
 topics: ["AI literacy", "Facilitation", "Programme coordination"]
 thumbnail: ""
 thumbnail_alt: ""
-links: []
+links:
+  - { label: "ASEAN Secretariat news on AI Ready ASEAN", url: "https://asean.org/secretary-general-of-asean-discusses-groundbreaking-ai-initiative-with-asean-foundation" }
 detail_page: true
+todo:                # shown in the local preview only
+  - "Photo of you training, with consent from the people in it"
+  - "Certificate, photo or post for the 2nd Place award"
+  - "One thing participants did differently after a session"
 ---
+
+AI Ready ASEAN is an ASEAN Foundation programme supported by Google.org. In Lao PDR I worked on it through XM Technovator from October 2025 to August 2026.
+
+The sessions covered practical and responsible use of AI. I helped adapt the materials for Lao learners and changed the delivery for students, educators, parents and the public. For the Lao AI Skills Dialogue 2026, I coordinated stakeholders, prepared sessions and helped design the consultation.

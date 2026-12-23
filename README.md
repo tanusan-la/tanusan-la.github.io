@@ -37,6 +37,7 @@ The archive page lists every highlight project automatically, plus the rows in `
 - `order` sets the position in the list, `draft: true` hides a project, and `results` and `links` are optional.
 - Work with no code or screenshots fits too: leave `thumbnail` and `links` empty.
 - **Images:** put the original in `src/assets/img/src/` and set `thumbnail: "assets/img/src/name.jpg"` and `thumbnail_alt`. The build makes resized AVIF, WebP and JPEG versions automatically.
+- **Still to add:** list missing items under `todo:`. They show at the bottom of the project page in the local preview and never on the published site.
 - **A page of its own:** set `detail_page: true`. The text below the front matter becomes `/projects/<file-name>/`, and the card links to it.
 
 **Social icons.** Add only the profiles you use under `socials:` in `site.yaml`. `network` is a [Simple Icons](https://simpleicons.org) slug, such as `github`, `x`, `instagram` or `behance`. LinkedIn is not in Simple Icons, so `src/assets/icons/linkedin.svg` holds the official LinkedIn In-Bug from brand.linkedin.com, wrapped so it takes the icon colour. All other icons come from Lucide. The email icon and the "Get in touch" link appear once `email` is set.

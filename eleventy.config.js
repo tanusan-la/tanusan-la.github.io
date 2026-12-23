@@ -46,6 +46,9 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addShortcode("icon", icon);
 
+  // Project `todo` placeholders show in local builds, never on the published site.
+  eleventyConfig.addGlobalData("showTodo", !process.env.GITHUB_ACTIONS);
+
   // Responsive, optimized thumbnail (AVIF/WebP + fallback) generated at build time.
   eleventyConfig.addShortcode("thumbnail", async function (src, alt, sizes = "(min-width: 640px) 200px, 100vw", cls = "project-thumb") {
     if (!src) return "";
