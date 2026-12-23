@@ -12,8 +12,8 @@ location: "Vientiane, Lao PDR"
 
 # Three proof points shown at the top of About. Keep each label short.
 key_facts:
-  - value: "4,500+"
-    label: "people trained directly in AI literacy"
+  - value: "4,574"
+    label: "people trained directly in AI literacy: 3,762 with AI Ready ASEAN and 812 with AIM ASEAN"
   - value: "UN Youth Advisory Board"
     label: "first cohort member, Lao PDR, 2026–2028"
   - value: "2nd Place"
@@ -84,7 +84,7 @@ areas:
     tag: "AI & digital"
     title: "AI & digital literacy"
     short: "AI & digital literacy"
-    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. Directly trained more than 4,500 people, from students and the public to small businesses and government."
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. Directly trained 4,574 people: 3,762 through AI Ready ASEAN (students, educators and the public) and 812 through AIM ASEAN (small businesses and government)."
     skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
     link_text: "View projects"
     link: "#projects"
@@ -111,15 +111,15 @@ areas:
 
 # Highlight numbers under the areas. count = number to animate (optional).
 highlights:
-  - tone: amber
-    value: "5,000+"
-    count: 5000
-    suffix: "+"
-    label: "children, youth and adults trained, led or advised"
+  # AI training figures confirmed 22 Dec 2026: 3,762 (AI Ready ASEAN) + 812 (AIM ASEAN) = 4,574.
   - tone: blue
+    value: "4,574"
+    count: 4574
+    label: "people I trained directly in AI literacy, across two programmes"
+  - tone: amber
     value: "3,762"
     count: 3762
-    label: "people trained in AI literacy with AI Ready ASEAN"
+    label: "of them with AI Ready ASEAN; the other 812 with AIM ASEAN"
   - tone: navy
     value: "2026–28"
     label: "UN Youth Advisory Board"
