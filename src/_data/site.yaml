@@ -16,8 +16,8 @@ key_facts:
     label: "people trained directly in AI literacy, across two programmes"
   - value: "UN Youth Advisory Board"
     label: "first cohort member, Lao PDR, 2026–2028"
-  - value: "2nd Place"
-    label: "Outstanding AI Master Trainer, AI Ready ASEAN, 2026"   # leave empty to hide
+  - value: "2nd National Outstanding"
+    label: "AI Master Trainer, AI Ready ASEAN, 2026"   # leave empty to hide
 
 # Used for the <title>, search results and link previews (plain text).
 description: "Tounou (Tanu) Chanthavongsa is an AI literacy trainer and project coordinator in Lao PDR, and Vice Curator of the Global Shapers Vientiane Hub."
@@ -72,8 +72,7 @@ socials:
 
 # ── Home page (digital business card) ───────────────────────────
 greeting: "ສະບາຍດີ"   # Lao "hello", shown as a small tag before the intro
-headline: "AI Literacy Trainer and Project Coordinator"   # shown under the name
-hello: "I'm Tanu. I help young people and communities in Lao PDR build skills and take part in decisions that affect them. I'm also Vice Curator of the Global Shapers Vientiane Hub."
+hello: "I'm Tanu. I train people in AI literacy and coordinate youth programmes in Lao PDR. I'm also Vice Curator of the Global Shapers Vientiane Hub."
 languages: "Lao · Thai · English · Japanese"
 # "Save contact" button. The file lives in src/assets/files/.
 vcard: "assets/files/tounou-chanthavongsa.vcf"
@@ -82,13 +81,13 @@ vcard: "assets/files/tounou-chanthavongsa.vcf"
 # icon = Lucide icon name. link = where "View ..." goes (#cv, #projects or /archive/).
 areas:
   - tone: blue
-    photo: "assets/img/src/ai-ready-award.jpg"
-    photo_alt: "Tounou Chanthavongsa holding the 2nd Place award at the Lao AI Skills Dialogue 2026"
+    photo: "assets/img/src/ai-ready-students-close.jpg"
+    photo_alt: "Tounou Chanthavongsa with students at an AI Ready ASEAN training"
     icon: sparkles
     tag: "AI & digital"
     title: "AI & digital literacy"
     short: "AI & digital literacy"
-    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. I train students, educators, small businesses and government staff."
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. I directly trained 4,574 people across the two programmes, from students and educators to small businesses and government."
     skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
     link_text: "View projects"
     link: "#projects"
@@ -115,16 +114,16 @@ areas:
     link_text: "View programmes"
     link: "/archive/"
 
-# Highlight results in the profile card. count = number to animate (optional).
+# Highlight numbers under the areas. count = number to animate (optional).
 highlights:
   # AI training figures confirmed 22 Dec 2026: 3,762 (AI Ready ASEAN) + 812 (AIM ASEAN) = 4,574.
   - tone: blue
     value: "4,574"
     count: 4574
-    label: "people I trained directly in AI literacy"
+    label: "people I trained directly in AI literacy, across two programmes"
   - tone: navy
-    value: "2nd Place"
-    label: "Outstanding AI Master Trainer, Lao PDR, 2026"
+    value: "2026–28"
+    label: "UN Youth Advisory Board"
 
 # "My path so far" roadmap. now: true marks the current stop.
 roadmap_intro: "Key steps, from youth education to AI literacy and environmental work."

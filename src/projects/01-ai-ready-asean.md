@@ -10,7 +10,7 @@ summary: "A national AI literacy programme building practical, responsible AI sk
 contribution: "AI Master Trainer and Project Coordinator. I delivered training, adapted sessions for different participant groups, and handled coordination, participant data, reporting and logistics. I also helped plan and run the Lao AI Skills Dialogue 2026."
 results:
   - "Trained 3,762 people directly across education, institutions and the public"
-  - "Recognised 2nd Place, Outstanding AI Master Trainer in Lao PDR (2026)"
+  - "Recognised as 2nd National Outstanding AI Master Trainer in Lao PDR (2026)"
 topics: ["AI literacy", "Facilitation", "Programme coordination"]
 thumbnail: "assets/img/src/ai-ready-students.jpg"
 thumbnail_alt: "Tounou Chanthavongsa standing with students after an AI Ready ASEAN training at the Faculty of Economics and Business Management"
@@ -24,4 +24,4 @@ AI Ready ASEAN is an ASEAN Foundation programme supported by Google.org. In Lao 
 
 The sessions covered practical and responsible use of AI. I helped adapt the materials for Lao learners and changed the delivery for students, educators, parents and the public. For the Lao AI Skills Dialogue 2026, I coordinated stakeholders, prepared sessions and helped design the consultation.
 
-<div class="detail-media">{% thumbnail "assets/img/src/ai-ready-award.jpg", "Tounou Chanthavongsa holding the 2nd Place award at the Lao AI Skills Dialogue 2026", "(min-width: 44rem) 640px, 100vw" %}</div>
+<div class="detail-media">{% thumbnail "assets/img/src/ai-ready-award.jpg", "Tounou Chanthavongsa holding the 2nd National Outstanding AI Master Trainer award at the Lao AI Skills Dialogue 2026", "(min-width: 44rem) 640px, 100vw" %}</div>

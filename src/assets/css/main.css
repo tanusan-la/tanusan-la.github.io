@@ -45,19 +45,17 @@ main:focus { outline: none; }
 /* Profile card */
 .profile { padding-top: 0; overflow: hidden; }
 .band { height: 4.5rem; margin: 0 -1.25rem; background: var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.18'%3E%3Cpath d='M14 2 26 14 14 26 2 14Z'/%3E%3Cpath d='M14 9 19 14 14 19 9 14Z'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 28px 28px; }
-.who { margin-top: -2.25rem; }
+.who { display: flex; gap: 1rem; margin-top: -2.25rem; align-items: flex-start; }
+.who picture { flex: none; }
 .avatar { width: 5.25rem; height: 5.25rem; border-radius: 50%; object-fit: cover; object-position: 50% 25%; border: 4px solid var(--card); background: var(--mist); display: block; }
-.who > div { padding-top: .6rem; }
-.name { font-size: 1.6875rem; font-weight: 800; margin: 0; letter-spacing: -.035em; line-height: 1.2; }
-.headline { color: var(--strong); font-weight: 700; line-height: 1.4; margin: .25rem 0 0; }
+.who > div { padding-top: 2.6rem; }
+.name { font-size: 1.25rem; font-weight: 800; margin: 0; letter-spacing: -.03em; }
 .loc { display: flex; align-items: center; gap: .3rem; color: var(--muted); font-size: .875rem; margin: .15rem 0 0; }
 .loc .icon { width: .95rem; height: .95rem; }
 .lao { display: inline-block; font: 600 .8125rem/1 "Noto Sans Lao", var(--font); color: var(--navy); background: var(--mist); padding: .3rem .55rem; border-radius: .5rem; margin-right: .25rem; vertical-align: .1em; }
 .hello { margin: 1.1rem 0 0; }
 .areas { display: flex; flex-wrap: wrap; gap: .375rem; margin-top: 1rem; }
 .areas li { font-size: .8125rem; font-weight: 700; padding: .3rem .7rem; border-radius: .6rem; color: var(--ink); background: var(--tint); }
-/* Phones: keep Save contact and Download CV above the bottom menu. */
-@media (max-width: 39.99rem) { .areas { display: none; } }
 .langs { display: flex; align-items: center; gap: .4rem; font-size: .8125rem; color: var(--muted); margin: .75rem 0 0; }
 .langs .icon { width: 1rem; height: 1rem; }
 .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: 1.25rem; }
@@ -101,10 +99,11 @@ main:focus { outline: none; }
 .p-more .icon { width: 1rem; height: 1rem; }
 
 /* Highlights */
-.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: 1rem; }
-.facts li { border-radius: 1rem; padding: .875rem; background: var(--tint); }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.facts li { border-radius: var(--r); padding: 1.25rem 1rem; background: var(--card); }
+.facts li::before { content: ""; display: block; width: 1.75rem; height: .3rem; border-radius: 1rem; background: var(--solid); margin-bottom: .75rem; }
 .facts strong { display: block; white-space: nowrap; font-size: clamp(1.1875rem, 5.2vw, 1.625rem); font-weight: 800; line-height: 1.1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; color: var(--ink); }
-.facts span { display: block; font-size: .8125rem; margin-top: .35rem; line-height: 1.35; font-weight: 500; color: var(--text); }
+.facts span { display: block; font-size: .8125rem; margin-top: .35rem; line-height: 1.35; font-weight: 500; color: var(--muted); }
 
 /* Roadmap: a road with stops, vertical on phones and horizontal on desktop */
 .road { position: relative; padding: 1.5rem 1.25rem; }
