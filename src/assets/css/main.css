@@ -56,6 +56,8 @@ main:focus { outline: none; }
 .hello { margin: 1.1rem 0 0; }
 .areas { display: flex; flex-wrap: wrap; gap: .375rem; margin-top: 1rem; }
 .areas li { font-size: .8125rem; font-weight: 700; padding: .3rem .7rem; border-radius: .6rem; color: var(--ink); background: var(--tint); }
+/* Phones: keep Save contact and Download CV above the bottom menu. */
+@media (max-width: 39.99rem) { .areas { display: none; } }
 .langs { display: flex; align-items: center; gap: .4rem; font-size: .8125rem; color: var(--muted); margin: .75rem 0 0; }
 .langs .icon { width: 1rem; height: 1rem; }
 .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: 1.25rem; }
