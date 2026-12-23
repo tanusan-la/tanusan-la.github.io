@@ -11,14 +11,14 @@ results:
   - "234 people took part in the That Luang edition, including 212 youth volunteers"
   - "About 80 bags of rubbish collected and 15 waste collection points set up"
 topics: ["Environment", "Volunteer coordination", "Public awareness"]
-thumbnail: "assets/img/src/cleanup-that-luang.jpg"
-thumbnail_alt: "Volunteers in campaign shirts walking towards That Luang with rubbish bags"
+thumbnail: "assets/img/src/cleanup-first-group.jpg"
+thumbnail_alt: "The first group of Cleanup for Environmental Health volunteers with campaign banners"
 links: []
 detail_page: true
 todo:                # shown in the local preview only
-  - "Photo and facts from the very first clean-up group (Vol.1)"
+  - "Date, place and number of volunteers for the first clean-up"
 ---
 
-The That Luang Festival draws large crowds and leaves a lot of waste. From 4 to 9 November 2022, volunteers set up sorting points, ran a booth on climate change and picked up rubbish in the evenings.
+The photo shows our first group of volunteers. The second edition took place at the That Luang Festival, which draws large crowds and leaves a lot of waste. From 4 to 9 November 2022, volunteers set up sorting points, ran a booth on climate change and picked up rubbish in the evenings.
 
 Before the festival, we trained volunteers to plan and lead activities. It was the first volunteer training for some of them. Afterwards, we met to review what had worked and what to change next time.
