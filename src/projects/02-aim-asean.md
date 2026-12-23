@@ -23,4 +23,4 @@ todo:                # shown in the local preview only
 
 AIM ASEAN is run by the ASEAN Foundation with AVPN. XM Technovator was its local partner in Lao PDR, and I coordinated the work there from January 2025 to September 2026.
 
-I helped adapt the AI curriculum to the Lao context and to specific sectors. The 3,850 figure is the national target for the programme. The 812 people below are those I trained directly.
+I helped adapt the AI curriculum to the Lao context and to specific sectors. The programme's national target was 3,850 MSMEs. I directly trained 812 people.

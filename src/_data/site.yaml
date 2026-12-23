@@ -6,7 +6,7 @@
 
 name: "Tounou Chanthavongsa"
 nickname: "Tanu"            # shown after your name; leave empty to hide
-role: "AI Literacy Trainer · Youth Programme Coordinator · Intern, Earth Systems"
+role: "AI Literacy Trainer · Project Coordinator · Intern, Earth Systems"
 tagline: "I design and coordinate youth programmes and AI literacy training in Lao PDR and across Southeast Asia."
 location: "Vientiane, Lao PDR"
 
@@ -20,7 +20,7 @@ key_facts:
     label: "Outstanding AI Master Trainer, AI Ready ASEAN, 2026"   # leave empty to hide
 
 # Used for the <title>, search results and link previews (plain text).
-description: "Tounou (Tanu) Chanthavongsa is an AI literacy trainer and youth programme coordinator in Lao PDR, and an intern at Earth Systems, an environmental and social consultancy."
+description: "Tounou (Tanu) Chanthavongsa is an AI literacy trainer and project coordinator in Lao PDR, and an intern at Earth Systems, an environmental and social consultancy."
 
 # Full public URL, no trailing slash (used for link previews and the sitemap).
 url: "https://tanusan-la.github.io"
@@ -121,7 +121,7 @@ highlights:
   - tone: amber
     value: "3,762"
     count: 3762
-    label: "of them with AI Ready ASEAN; the other 812 with AIM ASEAN"
+    label: "people trained directly through AI Ready ASEAN, part of the 4,574"
   - tone: navy
     value: "2026–28"
     label: "UN Youth Advisory Board"
