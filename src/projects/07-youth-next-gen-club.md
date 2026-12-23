@@ -15,7 +15,6 @@ thumbnail_alt: ""
 links: []
 detail_page: true
 todo:                # shown in the local preview only
-  - "Photo from the competition, with consent"
   - "The winning idea, or one idea students developed"
   - "Link to a public post or report"
 ---

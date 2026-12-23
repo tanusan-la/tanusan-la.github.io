@@ -15,7 +15,6 @@ thumbnail_alt: ""
 links: []
 detail_page: true
 todo:                # shown in the local preview only
-  - "Photo, only with consent from participants and their guardians"
   - "One message the young people presented"
   - "Link to a public post about the event"
 ---
