@@ -60,7 +60,7 @@ The archive page lists every highlight project automatically, plus the rows in `
    ```
 3. On GitHub, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
 4. The workflow in `.github/workflows/deploy.yml` then builds, checks and publishes the site on every push to `main`. It sets the correct path prefix for either URL type automatically. Follow the progress in the **Actions** tab.
-5. Optional: set `url:` in `site.yaml` to your final address, for link previews. To use a custom domain, add it under Settings → Pages.
+5. Set `url:` in `site.yaml` to your final address. Link previews, `sitemap.xml` and `robots.txt` use it. The preview picture is `src/assets/img/og.jpg`. To use a custom domain, add it under Settings → Pages.
 
 To test the project-site paths locally, build with a prefix:
 

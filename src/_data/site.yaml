@@ -22,8 +22,10 @@ key_facts:
 # Used for the <title>, search results and link previews (plain text).
 description: "Tounou (Tanu) Chanthavongsa is an AI literacy trainer and youth programme coordinator in Lao PDR, and an intern at Earth Systems, an environmental and social consultancy."
 
-# Full public URL once published (used for link previews). Leave empty until then.
-url: ""
+# Full public URL, no trailing slash (used for link previews and the sitemap).
+url: "https://tanusan-la.github.io"
+# Link-preview picture, 1200×630. It has the title baked in: update it when `role` changes.
+og_image: "assets/img/og.jpg"
 
 # Profile photo shown above your name. Put a square-ish photo (at least 400×400 px)
 # at this path; it is resized and optimized automatically. Hidden until the file exists.

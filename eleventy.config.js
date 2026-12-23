@@ -43,6 +43,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets/css": "assets/css", "src/assets/js": "assets/js" });
   eleventyConfig.addPassthroughCopy("src/assets/files");
   eleventyConfig.addPassthroughCopy("src/assets/img/logos");
+  eleventyConfig.addPassthroughCopy("src/assets/img/og.jpg");
 
   eleventyConfig.addShortcode("icon", icon);
 

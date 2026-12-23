@@ -6,14 +6,21 @@
   {%- set pageTitle = (title ~ " — " ~ site.name) if title else (site.name ~ " — " ~ site.role) %}
   {%- set pageTitle = pageTitle | replace("[[", "") | replace("]]", "") %}
   <title>{{ pageTitle }}</title>
-  <meta name="description" content="{{ site.description }}">
+  <meta name="description" content="{{ summary or site.description }}">
   <meta name="theme-color" content="#f3f4f6">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ pageTitle }}">
-  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:description" content="{{ summary or site.description }}">
+  <meta property="og:site_name" content="{{ site.name }}">
   {%- if site.url %}
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:image" content="{{ site.url }}/{{ site.og_image }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.name }}, {{ site.role }}">
+  <meta name="twitter:card" content="summary_large_image">
   {%- endif %}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
