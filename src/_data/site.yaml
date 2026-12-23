@@ -6,7 +6,7 @@
 
 name: "Tounou Chanthavongsa"
 nickname: "Tanu"            # shown after your name; leave empty to hide
-role: "Environmental and Social Consultant · People Development · AI Literacy"
+role: "AI Literacy Trainer · Youth Programme Coordinator · Intern, Earth Systems"
 tagline: "I design and coordinate youth programmes and AI literacy training in Lao PDR and across Southeast Asia."
 location: "Vientiane, Lao PDR"
 
@@ -20,7 +20,7 @@ key_facts:
     label: "Outstanding AI Master Trainer, AI Ready ASEAN, 2026"   # leave empty to hide
 
 # Used for the <title>, search results and link previews (plain text).
-description: "Tounou (Tanu) Chanthavongsa, early-career environmental and social consultant in Lao PDR. He also designs training and leadership programmes and teaches AI literacy."
+description: "Tounou (Tanu) Chanthavongsa is an AI literacy trainer and youth programme coordinator in Lao PDR, and an intern at Earth Systems, an environmental and social consultancy."
 
 # Full public URL once published (used for link previews). Leave empty until then.
 url: ""
@@ -70,7 +70,7 @@ socials:
 
 # ── Home page (digital business card) ───────────────────────────
 greeting: "ສະບາຍດີ"   # Lao "hello", shown as a small tag before the intro
-hello: "I'm Tanu, an early-career environmental and social consultant. I also design training and leadership programmes and teach AI literacy across Lao PDR."
+hello: "I'm Tanu. I train people in AI literacy and coordinate youth programmes in Lao PDR. I'm also an intern at Earth Systems, supporting environmental and social projects."
 languages: "Lao · Thai · English · Japanese"
 # "Save contact" button. The file lives in src/assets/files/.
 vcard: "assets/files/tounou-chanthavongsa.vcf"
@@ -78,13 +78,23 @@ vcard: "assets/files/tounou-chanthavongsa.vcf"
 # Three areas of work. tone = navy | amber | blue. art = file in src/_includes/art/.
 # icon = Lucide icon name. link = where "View ..." goes (#cv, #projects or /archive/).
 areas:
+  - tone: blue
+    art: ai
+    icon: sparkles
+    tag: "AI & digital"
+    title: "AI & digital literacy"
+    short: "AI & digital literacy"
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. Directly trained more than 4,500 people, from students and the public to small businesses and government."
+    skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
+    link_text: "View projects"
+    link: "#projects"
   - tone: navy
     art: environment
     icon: leaf
     tag: "Environment"
     title: "Environment & social inclusion"
     short: "Environment & social inclusion"
-    text: "Environmental and social consulting support at Earth Systems. Builds on a degree in Community and Rural Development, community health work with PFHA and YSEALI training in natural resources management."
+    text: "Intern at Earth Systems, supporting environmental and social consulting projects. Builds on a degree in Community and Rural Development, community health work with PFHA and YSEALI training in natural resources management."
     skills: ["Community consultation", "Stakeholder coordination", "Data analysis", "GIS mapping"]
     link_text: "View experience"
     link: "#cv"
@@ -98,16 +108,6 @@ areas:
     skills: ["Programme design", "Workshop facilitation", "Training of trainers", "Grant proposals"]
     link_text: "View programmes"
     link: "/archive/"
-  - tone: blue
-    art: ai
-    icon: sparkles
-    tag: "AI & digital"
-    title: "AI & digital literacy"
-    short: "AI & digital literacy"
-    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. Directly trained more than 4,500 people, from students and the public to small businesses and government."
-    skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
-    link_text: "View projects"
-    link: "#projects"
 
 # Highlight numbers under the areas. count = number to animate (optional).
 highlights:
@@ -125,7 +125,7 @@ highlights:
     label: "UN Youth Advisory Board"
 
 # "My path so far" roadmap. now: true marks the current stop.
-roadmap_intro: "Key steps, from youth education to environmental and social work."
+roadmap_intro: "Key steps, from youth education to AI literacy and environmental work."
 roadmap:
   - year: "2020"
     tone: amber
@@ -152,7 +152,7 @@ roadmap:
     icon: leaf
     now: true
     title: "Environmental and social work"
-    text: "Joined Earth Systems; UN Youth Advisory Board"
+    text: "Intern at Earth Systems; member of the UN Youth Advisory Board"
 
 # "Organisations I've worked and studied with", under the roadmap.
 # main: true shows a logo straight away; the rest sit under "More organisations".
