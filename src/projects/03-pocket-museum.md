@@ -11,7 +11,7 @@ contribution: "Regional Project Lead. I led the four-country team from planning 
 results:
   - "158 people took part in person across the four countries"
   - "96 people joined our regional webinar"
-  - "5,700+ engagements with our online posts"
+  - "5,000+ engagements with our online posts"
 topics: ["Mental wellness", "Regional teams", "Grant management"]
 thumbnail: "assets/img/src/pocket-museum-circle.jpg"
 thumbnail_alt: "Young people sitting in a circle under trees at the Pocket Museum workshop in Vientiane"

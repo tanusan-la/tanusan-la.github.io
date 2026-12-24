@@ -12,6 +12,17 @@ if (!calm) document.querySelectorAll("[data-count]").forEach((el) => {
   requestAnimationFrame(step);
 });
 
+// The road in "My path so far" draws itself once, the first time it is seen.
+const road = document.querySelector(".road");
+if (road && !calm) {
+  road.classList.add("wait");
+  new IntersectionObserver(([e], io) => {
+    if (!e.isIntersecting) return;
+    road.classList.replace("wait", "go");
+    io.disconnect();
+  }, { threshold: 0.3 }).observe(road);
+}
+
 // Archive filters (only on /archive/). Buttons stay hidden without JS, so all rows show.
 (() => {
   const group = document.querySelector(".filters");

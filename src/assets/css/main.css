@@ -44,8 +44,12 @@ main:focus { outline: none; }
 
 /* Profile card */
 .profile { padding-top: 0; overflow: hidden; }
-.band { height: 4.5rem; margin: 0 -1.25rem; background: var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.18'%3E%3Cpath d='M14 2 26 14 14 26 2 14Z'/%3E%3Cpath d='M14 9 19 14 14 19 9 14Z'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 28px 28px; }
-.who { display: flex; gap: 1rem; margin-top: -2.25rem; align-items: flex-start; }
+.band { position: relative; height: 4.5rem; margin: 0 -1.25rem; background: var(--navy); }
+/* Sinh-hem diamonds in two sets of threads, so they can weave in from both sides. */
+.band::before, .band::after { content: ""; position: absolute; inset: 0; opacity: .3; }
+.band::before { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath fill='none' stroke='%23ffffff' stroke-opacity='.6' d='M14 2 26 14M2 14 14 26M14 9 19 14M9 14 14 19'/%3E%3C/svg%3E"); }
+.band::after { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath fill='none' stroke='%23ffffff' stroke-opacity='.6' d='M26 14 14 26M14 2 2 14M19 14 14 19M14 9 9 14'/%3E%3C/svg%3E"); }
+.who { position: relative; display: flex; gap: 1rem; margin-top: -2.25rem; align-items: flex-start; }
 .who picture { flex: none; }
 .avatar { width: 5.25rem; height: 5.25rem; border-radius: 50%; object-fit: cover; object-position: 50% 25%; border: 4px solid var(--card); background: var(--mist); display: block; }
 .who > div { padding-top: 2.6rem; }
@@ -235,13 +239,16 @@ main:focus { outline: none; }
 
 /* ── Motion (skipped when the visitor asks for less motion) ── */
 @media (prefers-reduced-motion: no-preference) {
-  @keyframes up { from { opacity: 0; transform: translateY(16px); } }
+  /* Signature: the band pattern weaves in once, then the road draws itself when it comes into view. */
+  @keyframes weave { from { clip-path: inset(0 100% 0 0); opacity: 1; } 75% { opacity: 1; } to { clip-path: inset(0); } }
+  @keyframes weave-back { from { clip-path: inset(0 0 0 100%); opacity: 1; } 75% { opacity: 1; } to { clip-path: inset(0); } }
+  .band::before { animation: weave 1.1s var(--ease) both; }
+  .band::after { animation: weave-back 1.1s .15s var(--ease) both; }
+  @keyframes road { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
   @keyframes pop { from { opacity: 0; transform: scale(.6); } }
-  .side > *, .main > :nth-child(-n+5) { animation: up .6s var(--ease) both; }
-  .side > :nth-child(2) { animation-delay: .06s; }
-  .main > :nth-child(2) { animation-delay: .1s; } .main > :nth-child(3) { animation-delay: .16s; } .main > :nth-child(n+4) { animation-delay: .22s; }
-  .stop .pin { animation: pop .5s var(--ease) both; }
-  .stop:nth-child(2) .pin { animation-delay: .1s; } .stop:nth-child(3) .pin { animation-delay: .2s; } .stop:nth-child(4) .pin { animation-delay: .3s; } .stop:nth-child(5) .pin { animation-delay: .4s; }
+  .road.go .stops::before { animation: road 1.5s cubic-bezier(.4, 0, .2, 1) both; }
+  .road.go .pin { animation: pop .45s var(--ease) backwards; }
+  .stop:nth-child(2) .pin { animation-delay: .3s; } .stop:nth-child(3) .pin { animation-delay: .6s; } .stop:nth-child(4) .pin { animation-delay: .9s; } .stop:nth-child(5) .pin { animation-delay: 1.2s; }
   .btn, .rows a, .pillar, .pin, .filters button { transition: transform .18s var(--ease), background-color .18s, box-shadow .25s; }
   .rows a:hover { background: var(--fill); }
   .btn:active, .rows a:active, .filters button:active { transform: scale(.97); }
@@ -251,6 +258,13 @@ main:focus { outline: none; }
   .stop:hover .pin { transform: translateY(-3px) rotate(-4deg); }
 }
 
+@media screen and (prefers-reduced-motion: no-preference) {
+  .road.wait .stops::before, .road.wait .pin { opacity: 0; }
+}
+@media (min-width: 56rem) and (prefers-reduced-motion: no-preference) {
+  @keyframes road-wide { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  .road.go .stops::before { animation-name: road-wide; }
+}
 
 /* Organisations: six main logos with names, the rest under "More organisations" */
 .networks .label { margin-bottom: 1rem; }
