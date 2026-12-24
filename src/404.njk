@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Page not found
+summary: This page does not exist or has moved.
+permalink: /404.html
+eleventyExcludeFromCollections: true
+---
+<div class="archive">
+  <a class="text-link back-link" href="/">{% icon "arrow-left" %}<span>{{ site.name }}</span></a>
+  <main id="content" tabindex="-1">
+    <h1 class="archive-title">Page not found</h1>
+    <p class="lead">This page does not exist or has moved. You can go back to the home page or look through all my work in the archive.</p>
+    <div class="not-found-links">
+      <a class="btn btn-primary" href="/">Go to the home page</a>
+      <a class="btn" href="/archive/">See the archive</a>
+    </div>
+  </main>
+</div>
