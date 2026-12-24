@@ -3,7 +3,7 @@ const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Count-up for highlight numbers (data-count). The final value is already in the HTML.
 if (!calm) document.querySelectorAll("[data-count]").forEach((el) => {
-  const end = +el.dataset.count, suffix = el.dataset.suffix || "", t0 = performance.now(), d = 1200;
+  const end = +el.dataset.count, suffix = el.dataset.suffix || "", t0 = performance.now(), d = 2000;
   const step = (t) => {
     const p = Math.min((t - t0) / d, 1);
     el.textContent = Math.round(end * (1 - (1 - p) ** 3)).toLocaleString("en-US") + suffix;

@@ -246,13 +246,13 @@ main:focus { outline: none; }
   /* Signature: the band pattern weaves in once, then the road draws itself when it comes into view. */
   @keyframes weave { from { clip-path: inset(0 100% 0 0); opacity: 1; } 75% { opacity: 1; } to { clip-path: inset(0); } }
   @keyframes weave-back { from { clip-path: inset(0 0 0 100%); opacity: 1; } 75% { opacity: 1; } to { clip-path: inset(0); } }
-  .band::before { animation: weave 1.1s var(--ease) both; }
-  .band::after { animation: weave-back 1.1s .15s var(--ease) both; }
+  .band::before { animation: weave 1.8s cubic-bezier(.4, 0, .2, 1) both; }
+  .band::after { animation: weave-back 1.8s .25s cubic-bezier(.4, 0, .2, 1) both; }
   @keyframes road { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
   @keyframes pop { from { opacity: 0; transform: scale(.6); } }
-  .road.go .stops::before { animation: road 1.5s cubic-bezier(.4, 0, .2, 1) both; }
-  .road.go .pin { animation: pop .45s var(--ease) backwards; }
-  .stop:nth-child(2) .pin { animation-delay: .3s; } .stop:nth-child(3) .pin { animation-delay: .6s; } .stop:nth-child(4) .pin { animation-delay: .9s; } .stop:nth-child(5) .pin { animation-delay: 1.2s; }
+  .road.go .stops::before { animation: road 2.6s cubic-bezier(.4, 0, .2, 1) both; }
+  .road.go .pin { animation: pop .7s var(--ease) backwards; }
+  .stop:nth-child(2) .pin { animation-delay: .52s; } .stop:nth-child(3) .pin { animation-delay: 1.04s; } .stop:nth-child(4) .pin { animation-delay: 1.56s; } .stop:nth-child(5) .pin { animation-delay: 2.08s; }
   .btn, .rows a, .pillar, .pin, .filters button { transition: transform .18s var(--ease), background-color .18s, box-shadow .25s; }
   .rows a:hover { background: var(--fill); }
   .btn:active, .rows a:active, .filters button:active { transform: scale(.97); }
