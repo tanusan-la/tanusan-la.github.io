@@ -1,0 +1,18 @@
+{#- One menu on every page: a bar at the bottom on phones, a pill at the top on desktop.
+    main.js marks the section in view on the home page; other pages mark their own item here. -#}
+{%- set home = "" if page.url == "/" else "/" %}
+{%- set onArchive = page.url == "/archive/" %}
+{%- set onProject = "/projects/" in page.url %}
+<nav class="menu" aria-label="Main">
+  <a href="{{ home }}#work">{% icon "briefcase" %}Work</a>
+  <a class="wide-only" href="{{ home }}#path">{% icon "map" %}Path</a>
+  <a href="{{ home }}#projects"{% if onProject %} aria-current="true"{% endif %}>{% icon "folder-open" %}Projects</a>
+  <a class="wide-only" href="/archive/"{% if onArchive %} aria-current="page"{% endif %}>{% icon "archive" %}Archive</a>
+  <a href="{{ home }}#cv">{% icon "file-text" %}CV</a>
+  {%- for s in site.socials %}{% if s.network == "whatsapp" %}
+  <a class="phone-only" href="{{ s.url }}">{% icon "brand:whatsapp" %}{{ s.label }}</a>
+  {%- endif %}{% endfor %}
+  {%- if site.vcard | fileExists %}
+  <a class="phone-only save" href="/{{ site.vcard }}" download>{% icon "user-plus" %}Save<span class="sr-only"> contact</span></a>
+  {%- endif %}
+</nav>

@@ -1,23 +1,31 @@
 ---
 layout: base.njk
 title: Archive
+summary: "Every programme, role, representation and award by Tounou Chanthavongsa, newest first."
 permalink: /archive/
 ---
-{#- Full archive: highlight projects + src/_data/archive.yaml. Filter buttons need JS; without it all rows show. -#}
+{#- Full archive: highlight projects + src/_data/archive.yaml. Search and filters need JS; without it they are hidden (main.css) and all rows show. -#}
 {%- set categories = ["Programme", "Training", "Representation", "Leadership", "Work", "Award", "Study"] %}
+{%- set byType = collections.archiveRows | groupby("category") %}
+{% include "menu.njk" %}
 <div class="archive">
-  <a class="text-link back-link" href="/#projects">{% icon "arrow-left" %}<span>{{ site.name }}</span></a>
   <main id="content" tabindex="-1">
     <h1 class="archive-title">Archive</h1>
-    <p class="lead">Every programme, role, representation and award, newest first. Rows marked Highlight have their own page with more detail.</p>
+    <p class="lead">Every programme, role, representation and award, newest first. Linked titles have their own page with more detail.</p>
 
-    <div class="filters" role="group" aria-label="Filter by type" hidden>
-      <button type="button" aria-pressed="true" data-filter="all">All</button>
-      {%- for c in categories %}
-      <button type="button" aria-pressed="false" data-filter="{{ c }}">{{ c }}</button>
-      {%- endfor %}
-    </div>
-    <p class="archive-count muted" aria-live="polite"></p>
+    <form class="finder" role="search">
+      <div class="search">
+        {% icon "search" %}
+        <input type="search" name="q" aria-label="Search the archive" placeholder="Search the archive" autocomplete="off">
+      </div>
+      <div class="filters" role="group" aria-label="Filter by type">
+        <button type="button" aria-pressed="true" data-filter="all">All <span class="n">{{ collections.archiveRows.length }}</span></button>
+        {%- for c in categories %}{% if byType[c] %}
+        <button type="button" aria-pressed="false" data-filter="{{ c }}">{{ c }} <span class="n">{{ byType[c].length }}</span></button>
+        {%- endif %}{% endfor %}
+      </div>
+    </form>
+    <p class="archive-count muted" role="status">Showing {{ collections.archiveRows.length }} of {{ collections.archiveRows.length }}</p>
 
     <table class="archive-table">
       <thead>
@@ -37,5 +45,10 @@ permalink: /archive/
         {%- endfor %}
       </tbody>
     </table>
+    <div class="empty" hidden>
+      <p><strong>Nothing matches that search.</strong> Try a shorter word or another type.</p>
+      <button class="btn" type="button" data-reset>{% icon "rotate-ccw" %}Show everything</button>
+    </div>
   </main>
+  {% include "contact.njk" %}
 </div>

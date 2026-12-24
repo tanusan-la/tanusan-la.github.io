@@ -7,6 +7,8 @@
 name: "Tounou Chanthavongsa"
 nickname: "Tanu"            # shown after your name; leave empty to hide
 role: "AI Literacy Trainer · Project Coordinator · Vice Curator, Global Shapers Vientiane Hub"
+# Short browser-tab and Google title for the home page (keep under 60 characters).
+title: "Tounou Chanthavongsa | AI Literacy Trainer, Lao PDR"
 tagline: "I design and coordinate youth programmes and AI literacy training in Lao PDR and across Southeast Asia."
 location: "Vientiane, Lao PDR"
 
@@ -73,6 +75,9 @@ socials:
 # ── Home page (digital business card) ───────────────────────────
 greeting: "ສະບາຍດີ"   # Lao "hello", shown as a small tag before the intro
 hello: "I'm Tanu. I train people in AI literacy and coordinate youth programmes in Lao PDR. I'm also Vice Curator of the Global Shapers Vientiane Hub."
+# Closing invitation at the bottom of every page.
+contact_heading: "Planning a training or youth programme?"
+contact_text: "Email me about work and partnerships, or send a quick message on WhatsApp."
 languages: "Lao · Thai · English · Japanese"
 # "Save contact" button. The file lives in src/assets/files/.
 vcard: "assets/files/tounou-chanthavongsa.vcf"

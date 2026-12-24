@@ -28,6 +28,8 @@ All content lives in `src/`. You never need to touch the layout files to change 
 | Profile photo | `src/assets/img/src/profile.jpg` (square, 400 px or larger) |
 | Project images (originals) | `src/assets/img/src/` |
 
+**Menu, contact and footer** are shared by every page: `src/_includes/menu.njk` and `contact.njk`. The closing invitation text is `contact_heading` and `contact_text` in `site.yaml`.
+
 The archive page lists every highlight project automatically, plus the rows in `archive.yaml`, newest first. Each row's `category` drives the filter buttons.
 
 **Placeholders.** Any text written `[[like this]]` is a placeholder. It shows with a dashed yellow outline on the site. Replace it with your own text and delete the brackets. `npm test` reports how many placeholders are left, and you can search `src/` for `[[` to find them.

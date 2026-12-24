@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- set pageTitle = (title ~ " — " ~ site.name) if title else (site.name ~ " — " ~ site.role) %}
+  {%- set pageTitle = (title ~ " — " ~ site.name) if title else site.title %}
   {%- set pageTitle = pageTitle | replace("[[", "") | replace("]]", "") %}
   <title>{{ pageTitle }}</title>
   <meta name="description" content="{{ summary or site.description }}">
@@ -23,15 +23,20 @@
   <meta name="twitter:card" content="summary_large_image">
   {%- endif %}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@500;600&display=swap">
   <link rel="stylesheet" href="/assets/css/main.css">
   <script src="/assets/js/main.js" defer></script>
+  {%- if page.url == "/" %}
+  <script type="application/ld+json">{{ site | personSchema | safe }}</script>
+  {%- endif %}
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
   {{ content | safe }}
+  <div class="toast" role="status"></div>
 </body>
 </html>

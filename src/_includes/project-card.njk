@@ -1,26 +1,20 @@
-{#- One project in the Projects list: summary + up to 2 results. Role, all results and topics
-    live on the project's own page (detail_page: true). Expects `p` (a collections.projects item). -#}
+{#- One project in the Projects list: photo, summary and up to 2 results. The whole row is one link.
+    Role, all results and topics live on the project's own page. Expects `p` (a collections.projects item). -#}
 {%- set d = p.data %}
 {%- set href = p.url if d.detail_page else (d.links[0].url if d.links and d.links.length else "") %}
-<li class="entry project reveal">
-  <div class="entry-date">
-    {%- if d.thumbnail %}{% thumbnail d.thumbnail, d.thumbnail_alt %}{% endif %}
-    <span class="entry-year">{{ d.year }}</span>
-    {%- if d.type %}<span class="entry-type">{{ d.type }}</span>{% endif %}
-  </div>
+{%- set arrow = "arrow-right" if d.detail_page else "arrow-up-right" %}
+<li class="entry project">
+  {%- if d.thumbnail %}<div class="shot" style="view-transition-name: photo-{{ p.fileSlug }}">{% thumbnail d.thumbnail, d.thumbnail_alt, "(min-width: 640px) 260px, 100vw" %}</div>{% endif %}
   <div class="entry-body">
+    <p class="entry-date"><span class="entry-year">{{ d.year }}</span>{% if d.type %}<span>{{ d.type }}</span>{% endif %}</p>
     <h3 class="entry-title">
-      {%- if href %}
-      {%- set arrow = "arrow-right" if d.detail_page else "arrow-up-right" %}
-      <a href="{{ href }}">{{ d.title }}{% icon arrow, "icon icon-inline" %}</a>
-      {%- else %}
-      {{ d.title }}
-      {%- endif %}
+      {%- if href %}<a href="{{ href }}">{{ d.title }}{% icon arrow, "icon icon-inline" %}</a>
+      {%- else %}{{ d.title }}{% endif -%}
     </h3>
     {%- if d.org %}<p class="entry-org">{{ d.org }}</p>{% endif %}
     {%- if d.summary %}<p>{{ d.summary }}</p>{% endif %}
     {%- if d.results and d.results.length %}
-    <ul class="bullets results" aria-label="Results">{% for r in d.results.slice(0, 2) %}<li>{{ r }}</li>{% endfor %}</ul>
+    <ul class="bullets results" aria-label="Results">{% for r in d.results.slice(0, 2) %}<li>{{ r | boldCounts | safe }}</li>{% endfor %}</ul>
     {%- endif %}
   </div>
 </li>

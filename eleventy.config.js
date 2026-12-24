@@ -51,7 +51,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addGlobalData("showTodo", !process.env.GITHUB_ACTIONS);
 
   // Responsive, optimized thumbnail (AVIF/WebP + fallback) generated at build time.
-  eleventyConfig.addShortcode("thumbnail", async function (src, alt, sizes = "(min-width: 640px) 200px, 100vw", cls = "project-thumb") {
+  eleventyConfig.addShortcode("thumbnail", async function (src, alt, sizes = "(min-width: 640px) 200px, 100vw", cls = "project-thumb", eager = false) {
+    // Photos visible on arrival load right away; the rest wait until they are near the screen.
+    eager ||= cls === "avatar";
     if (!src) return "";
     const metadata = await Image(path.join("src", src), {
       widths: [400, 800, 1280],
@@ -59,16 +61,34 @@ export default function (eleventyConfig) {
       outputDir: "_site/assets/img/",
       urlPath: "/assets/img/",
     });
+    // A tiny blurred copy fills the frame until the real photo arrives.
+    const tiny = await Image(path.join("src", src), { widths: [24], formats: ["webp"], dryRun: true });
+    const { width: w, height: h, buffer } = tiny.webp[0];
+    const blur = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='2 2 ${w - 4} ${h - 4}'><filter id='b' x='0' y='0' width='100%' height='100%'><feGaussianBlur stdDeviation='1' edgeMode='duplicate'/></filter><image width='${w}' height='${h}' filter='url(#b)' href='data:image/webp;base64,${buffer.toString("base64")}'/></svg>`;
     return Image.generateHTML(metadata, {
+      style: `background:url(&quot;data:image/svg+xml,${encodeURIComponent(blur)}&quot;) center/cover`,
       alt: alt || "",
       sizes,
-      // The avatar is above the fold: load it right away; project images stay lazy.
-      loading: cls === "avatar" ? "eager" : "lazy",
-      fetchpriority: cls === "avatar" ? "high" : "auto",
-      decoding: "async",
+      loading: eager ? "eager" : "lazy",
+      fetchpriority: eager ? "high" : "auto",
+      decoding: eager ? "auto" : "async",
       class: cls,
     });
   });
+
+  // Tells search engines who this site is about (schema.org Person). "<" is escaped so text can't close the script tag.
+  eleventyConfig.addFilter("personSchema", (site) => JSON.stringify({
+    "@context": "https://schema.org", "@type": "Person",
+    name: site.name, alternateName: site.nickname, url: site.url + "/", image: `${site.url}/${site.og_image}`,
+    jobTitle: site.role.split(" · "), description: site.description,
+    address: { "@type": "PostalAddress", addressLocality: "Vientiane", addressCountry: "LA" },
+    knowsLanguage: site.languages.split(" · "),
+    sameAs: site.socials.filter((s) => ["linkedin", "instagram", "facebook"].includes(s.network)).map((s) => s.url),
+  }).replace(/</g, "\\u003c"));
+
+  // Bold the count in results such as "Trained 3,762 people" so it can be scanned.
+  eleventyConfig.addFilter("boldCounts", (s) =>
+    s.replace(/\b\d[\d,]*\+?(?= (?:people|volunteers|secondary|youth|engagements|bags)\b)/g, "<strong>$&</strong>"));
 
   // True only when the file actually exists, so we never render a broken "Download CV" link.
   eleventyConfig.addFilter("fileExists", (p) => !!p && fs.existsSync(path.join("src", p)));
@@ -92,6 +112,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("featuredProjects", (api) =>
     api.getFilteredByGlob("src/projects/*.md")
       .filter((p) => !p.data.draft && p.data.featured)
+      .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
+  );
+
+  // The other projects with their own page, shown as small tiles under the featured ones.
+  eleventyConfig.addCollection("moreProjects", (api) =>
+    api.getFilteredByGlob("src/projects/*.md")
+      .filter((p) => !p.data.draft && !p.data.featured && p.data.detail_page)
       .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
   );
 

@@ -1,0 +1,9 @@
+{#- Small linked project: photo (or icon), year and title. Expects `t` (a collections.projects item)
+    and an optional `tileLabel`. -#}
+<a class="tile" href="{{ t.url }}">
+  <span class="shot" style="view-transition-name: photo-{{ t.fileSlug }}">
+    {%- if t.data.thumbnail %}{% thumbnail t.data.thumbnail, "", "96px", "tile-photo" %}{% else %}{% icon "users" %}{% endif -%}
+  </span>
+  <span class="tile-text"><span class="tile-meta">{{ tileLabel or t.data.year }}</span>{{ t.data.title }}</span>
+  {% icon "arrow-right", "icon go" %}
+</a>
