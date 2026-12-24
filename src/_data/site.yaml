@@ -127,6 +127,13 @@ highlights:
     value: "770"
     count: 770
     label: "young people in youth programmes I led or mentored, 2022–2026"
+  # 12 projects: AI Ready ASEAN, AIM ASEAN, Pocket Museum, Hub website, Sinxay, Children's Day training,
+  # Youth Next Gen Club, Cleanup for Environmental Health, Young Entrepreneur Squad, Young Money Mind,
+  # Community Learning Center workshops, rural outreach (Volunteers House Group).
+  - tone: amber
+    value: "12"
+    count: 12
+    label: "projects I led, coordinated or mentored, 2021–2026"
 
 # "My path so far" roadmap. now: true marks the current stop.
 roadmap_intro: "Key steps, from youth education to AI literacy and environmental work."
