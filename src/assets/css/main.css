@@ -329,8 +329,11 @@ main:focus { outline: none; }
   .shot img, .area-photo { transition: transform .6s var(--ease); }
   .menu.ready::before { transition: transform .3s var(--ease), width .3s var(--ease), opacity .2s; }
   .toast { transition: opacity .2s, transform .3s var(--ease), visibility .2s; }
-  .contact.go .weave::before { animation: weave 2.4s cubic-bezier(.4, 0, .2, 1) both; }
-  .contact.go .weave::after { animation: weave-back 2.4s .3s cubic-bezier(.4, 0, .2, 1) both; }
+  /* Same drawing as the band, but it stays faint because text sits on top of it. */
+  @keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  @keyframes draw-back { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
+  .contact.go .weave::before { animation: draw 2.4s cubic-bezier(.4, 0, .2, 1) both; }
+  .contact.go .weave::after { animation: draw-back 2.4s .3s cubic-bezier(.4, 0, .2, 1) both; }
   .viewer[open] img { animation: grow .3s var(--ease); }
   .viewer[open]::backdrop { animation: fade .2s; }
   @keyframes grow { from { opacity: 0; transform: scale(.96); } }
