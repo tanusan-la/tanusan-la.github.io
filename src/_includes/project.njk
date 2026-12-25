@@ -7,8 +7,10 @@ layout: base.njk
   <a class="text-link back-link" href="/#projects">{% icon "arrow-left" %}<span>All projects</span></a>
   <main id="content" tabindex="-1">
     <header class="detail-head">
+      {%- if logo %}<img class="site-logo" src="/{{ logo }}" alt="" width="72" height="72">{% endif %}
       <h1 class="detail-title">{{ title }}</h1>
       {%- if summary %}<p class="lead">{{ summary }}</p>{% endif %}
+      {%- if live %}<p class="live"><a class="btn btn-primary" href="{{ live.url }}">{{ live.button }}{% icon "arrow-up-right" %}</a>{% if live.note %}<span>{{ live.note }}</span>{% endif %}</p>{% endif %}
     </header>
     {%- if thumbnail %}<div class="detail-media hero"><div class="shot" style="view-transition-name: photo-{{ page.fileSlug }}">{% thumbnail thumbnail, thumbnail_alt, "(min-width: 64rem) 960px, 100vw", "project-thumb", true %}</div></div>{% endif %}
     <div class="detail-cols">

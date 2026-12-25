@@ -30,6 +30,8 @@ All content lives in `src/`. You never need to touch the layout files to change 
 
 **Menu, contact and footer** are shared by every page: `src/_includes/menu.njk` and `contact.njk`. The closing invitation text is `contact_heading` and `contact_text` in `site.yaml`.
 
+**Websites and apps.** A project with `live: { url, button, line, note }` and `logo` gets an "Open" button on its page and in the archive, and is listed under "Websites and apps I built" on the home page and in the CV. Logos live in `src/assets/img/logos/`. Make the CV PDF again after a change.
+
 The archive page lists every highlight project automatically, plus the rows in `archive.yaml`, newest first. Each row's `category` drives the filter buttons.
 
 **Placeholders.** Any text written `[[like this]]` is a placeholder. It shows with a dashed yellow outline on the site. Replace it with your own text and delete the brackets. `npm test` reports how many placeholders are left, and you can search `src/` for `[[` to find them.

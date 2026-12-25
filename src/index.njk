@@ -132,6 +132,19 @@ permalink: /
         {% include "project-card.njk" %}
         {%- endeach %}
       </ol>
+      <h3 class="sub-heading">Websites and apps I built</h3>
+      <ul class="sites">
+        {%- for s in collections.sites %}
+        <li class="site">
+          <img class="site-logo" src="/{{ s.data.logo }}" alt="" width="72" height="72" loading="lazy">
+          <div class="site-text">
+            <h4 class="entry-title"><a href="{{ s.url }}">{{ s.data.title }}</a></h4>
+            <p>{{ s.data.live.line }}{% if s.data.live.note %} {{ s.data.live.note }}{% endif %}</p>
+          </div>
+          <a class="btn" href="{{ s.data.live.url }}">{{ s.data.live.button }}{% icon "arrow-up-right" %}</a>
+        </li>
+        {%- endfor %}
+      </ul>
       <h3 class="sub-heading">More projects</h3>
       <ul class="more-projects">
         {%- asyncEach t in collections.moreProjects %}

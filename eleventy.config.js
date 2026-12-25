@@ -118,7 +118,14 @@ export default function (eleventyConfig) {
   // The other projects with their own page, shown as small tiles under the featured ones.
   eleventyConfig.addCollection("moreProjects", (api) =>
     api.getFilteredByGlob("src/projects/*.md")
-      .filter((p) => !p.data.draft && !p.data.featured && p.data.detail_page)
+      .filter((p) => !p.data.draft && !p.data.featured && p.data.detail_page && !p.data.live)
+      .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
+  );
+
+  // Websites and apps people can open: projects with a `live` address. Used on the home page and the CV.
+  eleventyConfig.addCollection("sites", (api) =>
+    api.getFilteredByGlob("src/projects/*.md")
+      .filter((p) => !p.data.draft && p.data.live)
       .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99))
   );
 
@@ -137,6 +144,8 @@ export default function (eleventyConfig) {
       role: (p.data.contribution || "").split(". ")[0],
       category: p.data.category || "Programme",
       url: p.data.detail_page ? p.url : p.data.links?.[0]?.url,
+      logo: p.data.logo,
+      live: p.data.live,
       highlight: true,
     }));
     const extra = api.getAll()[0]?.data.archive || [];

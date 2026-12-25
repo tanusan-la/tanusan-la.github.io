@@ -13,10 +13,9 @@ results:
 topics: ["Next.js", "Sanity CMS", "Content architecture"]
 thumbnail: "assets/img/src/gsv-website-home.jpg"
 thumbnail_alt: "Home page of the Global Shapers Vientiane Hub website"
-links: []            # e.g. - { label: "Visit site", url: "https://…" }
+logo: "assets/img/logos/gsv-website.png"
+live: { url: "https://gscvientianehub.testweblao.workers.dev/", button: "Open the website", line: "The Hub's projects, members, events and news." }
 detail_page: true
-todo:                # shown in the local preview only
-  - "Live website URL"
 ---
 
 The site gives the Hub a public home for its projects, members and partners. I planned the sections, from About and Projects to Events and Become a Shaper, and coordinated a visual style that reflects Global Shapers branding and Lao identity.
