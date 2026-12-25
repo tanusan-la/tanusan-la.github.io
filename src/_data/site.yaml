@@ -14,7 +14,7 @@ location: "Vientiane, Lao PDR"
 
 # Three proof points shown at the top of About. Keep each label short.
 key_facts:
-  - value: "4,574"
+  - value: "5,552"
     label: "people trained directly in AI literacy, across two programmes"
   - value: "UN Youth Advisory Board"
     label: "first cohort member, Lao PDR, 2026–2028"
@@ -92,7 +92,7 @@ areas:
     tag: "AI & digital"
     title: "AI & digital literacy"
     short: "AI & digital literacy"
-    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. I directly trained 4,574 people across the two programmes, from students and educators to small businesses and government."
+    text: "Master trainer and coordinator for AI Ready ASEAN in Lao PDR, and lead trainer for AIM ASEAN. I directly trained 5,552 people across the two programmes, from students and educators to small businesses and government."
     skills: ["AI literacy training", "Canva & Adobe", "Web content", "Google Workspace"]
     link_text: "View projects"
     link: "#projects"
@@ -121,10 +121,10 @@ areas:
 
 # Highlight numbers under the areas. count = number to animate (optional).
 highlights:
-  # AI training figures confirmed 22 Dec 2026: 3,762 (AI Ready ASEAN) + 812 (AIM ASEAN) = 4,574.
+  # AI training figures confirmed by Tanu 25 Dec 2026 from his AI Class ASEAN profile: 4,740 (AI Ready ASEAN) + 812 (AIM ASEAN) = 5,552.
   - tone: blue
-    value: "4,574"
-    count: 4574
+    value: "5,552"
+    count: 5552
     label: "people I trained directly in AI literacy, across two programmes"
   # Youth figures given by Tanu 24 Dec 2026: workshops 113 + Young Money Mind 55 + Sinxay 50
   # + Children's Day 30 + Youth Next Gen Club 522 = 770. Clean-up and Pocket Museum are not included.

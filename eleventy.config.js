@@ -86,7 +86,7 @@ export default function (eleventyConfig) {
     sameAs: site.socials.filter((s) => ["linkedin", "instagram", "facebook"].includes(s.network)).map((s) => s.url),
   }).replace(/</g, "\\u003c"));
 
-  // Bold the count in results such as "Trained 3,762 people" so it can be scanned.
+  // Bold the count in results such as "Trained 4,740 people" so it can be scanned.
   eleventyConfig.addFilter("boldCounts", (s) =>
     s.replace(/\b\d[\d,]*\+?(?= (?:people|volunteers|secondary|youth|engagements|bags)\b)/g, "<strong>$&</strong>"));
 
